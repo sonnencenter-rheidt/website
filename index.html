@@ -503,10 +503,91 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
 .aktion-stempel{display:none}
 @media (max-width:760px){.aktion{grid-template-columns:1fr;grid-template-rows:auto auto auto}.aktion>img{grid-row:2}.aktion>.a-text{grid-row:3}.aktion-band{padding:14px 18px}.ab-frist{font-size:11px;padding:6px 12px}.hero-aktion{font-size:13.5px}.hero .wrap{padding-top:70px}}
 @media (prefers-reduced-motion:reduce){.ab-wort i{opacity:1;transform:none;animation:none!important}.hero-aktion{animation:none}}@media (max-width:1024px){.kopf-links{display:none!important}}
+/* Beauty-Vorschau 29.11.: lesbare Karten, warme Flächen, klare Kontaktwege */
+:root{--creme:#F8F5EF;--perl:#FFFEFC}
+.eyebrow{color:var(--gold-tief);letter-spacing:.14em;font-size:12px}
+.btn{letter-spacing:.1em;font-size:13px;min-height:48px}
+.top .wrap.kopf-reihe{height:96px}
+.brand img{height:78px}
+.nav-reihe nav.menu{padding-block:10px}
+.hero{min-height:min(76vh,720px)}
+.hero .wrap{padding-top:64px;padding-bottom:64px}
+.hero p{font-weight:400}
+.vk-text .termin-wege{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:20px}
+.vk-text .termin-wege .btn{margin-top:0;align-self:auto}
+.termin-wege .btn{padding:12px 18px}
+@media (max-width:1024px){
+  .top .wrap.kopf-reihe{height:84px}
+  .brand img{height:64px}
+  nav.menu.offen{max-height:calc(100dvh - 84px);overflow-y:auto;overscroll-behavior:contain}
+}
+@media (max-width:640px){
+  .hero{min-height:0}
+  .hero .wrap{padding-top:46px;padding-bottom:48px}
+  .hero p{font-size:17px;line-height:1.65}
+  .drei-karten,.regal{grid-template-columns:1fr;gap:24px}
+  .drei-karten .vk-text{padding:24px}
+  .drei-karten .vk-text .eyebrow{font-size:12px;letter-spacing:.12em}
+  .drei-karten .vk-text h3{font-size:28px;line-height:1.18;margin:8px 0 12px}
+  .drei-karten .vk-text p{font-size:16px;line-height:1.65}
+  .drei-karten .vk-text ul{display:grid;font-size:15px}
+  .drei-karten .vk-text .btn{font-size:13px;padding:13px 20px;letter-spacing:.08em;white-space:normal;width:auto}
+  .vk-feld span{font-size:30px}
+  .regal figure{padding:20px}
+  .regal b{font-size:23px}
+  .regal span{font-size:12px}
+  .regal p{font-size:15px;line-height:1.6}
+  .regal .pvid,.regal figure>img{max-height:340px}
+  .mobil-call{position:static;flex-wrap:wrap;background:var(--creme)}
+  .mobil-call a{flex:1 1 140px}
+  footer{padding-bottom:48px}
+  .hero-aktion{border-radius:18px;flex-wrap:wrap;max-width:100%}
+  .hero-aktion span{min-width:0;overflow-wrap:anywhere}
+}
+.bonusrechner{margin:4px 0 24px;padding:22px;background:var(--creme);border:1px solid var(--linie);border-radius:14px}.bonusrechner label{display:block;font-weight:600}.bonusrechner input{width:100%;accent-color:var(--gold-tief);margin:18px 0}.bonuswerte{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}.bonuswerte output{display:block;font-size:28px;color:var(--gold-tief)}.bonusrechner small{display:block;margin-top:12px;color:var(--grau);line-height:1.5}.hero .actions .btn{flex-shrink:0}.vorschau-hinweis{padding:10px 22px;background:#F8F5EF;color:#594719;text-align:center;font-size:14px}.vorschau-hinweis a{margin-left:12px}.film-hinweis{text-align:center;color:var(--grau);font-size:15px}.hero .actions{row-gap:12px}@media(max-width:640px){.hero .actions .btn{font-size:12px;padding:13px 20px}}
+
+/* Designvariante: ruhige Beauty-Editorial-Gestaltung */
+:root{--display:Georgia,"Times New Roman",serif;--gold:#A38A58;--gold-hell:#DDCDA9;--gold-tief:#7D673A;--goldverlauf:linear-gradient(#C7AE78,#C7AE78);--creme:#F7F3EB;--perl:#FFFEFB}
+h1,h2,h3{letter-spacing:-.035em;font-weight:400;line-height:1.12}
+h2{font-size:clamp(35px,4.2vw,54px)}
+.hero h1{font-size:clamp(48px,6.5vw,88px);max-width:13ch;line-height:1.04}
+h1 em.gold,h2 em.gold{font-style:italic}
+em.gold{color:var(--gold-tief);background:none}
+.hero em.gold,.cta em.gold{color:#E5D3AA}
+.eyebrow{font-family:var(--text);font-size:12px;letter-spacing:.12em}
+.btn{font-family:var(--text);text-transform:none;letter-spacing:.02em;font-size:14px;font-weight:600;transition:background .2s,color .2s}
+.btn-gold{background:#C7AE78;color:#29251D;box-shadow:none}
+.btn-gold:hover{background:#D6C18F}
+.btn-line.dunkel{color:#65532E;border-color:#B7A074}
+.ornament::before{height:1px;width:44px}
+.vk,.regal figure,.infobox{box-shadow:none;border-color:#E6DECF}
+.vorteile div{background:var(--creme)}
+.vorteile b,.regal b,.schritte b{font-family:var(--display);font-weight:400}
+.regal{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.regal figure{padding:22px;background:#FFFEFC}
+.regal b{font-size:27px}
+.regal .pvid{border-radius:8px}
+.pflege-mehr{border:0;padding:0;margin-top:30px}
+.pflege-mehr>summary{justify-content:center;align-items:center;border:1px solid #B7A074;border-radius:999px;width:fit-content;max-width:100%;margin:0 auto;padding:14px 24px;font:600 14px var(--text);color:#65532E;gap:18px;min-height:48px}
+.pflege-mehr>summary::after{font-size:22px}
+.pflege-mehr[open]>.regal{margin-top:32px}
+.pflege-mehr .regal p{margin:6px 0 0}
+.aktion,.aktion h3{opacity:1;transform:none;transition:none}
+.aktion-band,.hero-aktion b,.status i,.aktion-band::after{animation:none}
+.aktion-band::after{display:none}
+.ab-wort i,.aktion.sichtbar .ab-wort i{opacity:1;transform:none;animation:none}
+.hero-aktion{animation:none;box-shadow:none;border:1px solid #D4C5A5}
+.hero>img{animation:none;transform:none}
+.ticker{letter-spacing:.08em}
+@media(max-width:760px){.regal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.regal{grid-template-columns:1fr;gap:22px}.hero h1{font-size:clamp(44px,12vw,64px)}.drei-karten .vk-text h3{font-size:32px}.drei-karten .vk-text .btn{font-size:14px;letter-spacing:.02em}.regal b{font-size:27px}.hero .actions .btn{font-size:14px}.hero-aktion b{font-size:12px;letter-spacing:.08em}.hero-aktion{gap:10px}}
+
+.kontakt-wege{display:grid;gap:12px;margin-bottom:24px}.infobox .kontakt-wege .btn{margin-top:0;width:100%}.infobox a[href^="mailto:"]{overflow-wrap:anywhere}.hero>img{object-position:50% 48%}.rahmenbild img{object-position:50% 45%}@media(max-width:640px){.hero>img{object-position:62% 50%}.rahmenbild img{aspect-ratio:4/3;object-position:50% 38%}}
+/* Erster Besuch auf dem Handy: kurze, gut lesbare Schritte */
+@media(max-width:640px){.schritte{gap:12px}.schritte li{display:grid;grid-template-columns:38px minmax(0,1fr);column-gap:16px;padding:22px}.schritte li::before{grid-column:1;grid-row:1 / span 2;width:36px;height:36px;margin:0;font-size:19px}.schritte b{grid-column:2;font-size:23px;margin:0 0 6px}.schritte span{grid-column:2;font-size:15px}.intro .wrap{gap:32px}}
 </style>
 </head>
 <body>
-
 <div class="ticker" aria-label="Aktuelles"><div class="band" id="band"></div></div>
 
 <header class="top" id="kopf">
@@ -522,7 +603,7 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
     <nav class="menu" id="menu" aria-label="Hauptmenü">
       <a class="mobil-extra" href="#erster-besuch">Erster Besuch</a><a href="#leistungen">Sonnen</a>
       <a href="#suncard">Suncard</a><a href="#gutscheine">Gutscheine</a><a href="#naegel">Nägel</a><a href="#fusspflege">Fußpflege</a><a href="#pressotherapie">Pressotherapie</a>
-      <a href="#pflege">Pflege</a><a href="#besuch">Öffnungszeiten</a><a class="mobil-extra" href="#fragen">Fragen</a>
+      <a href="#besuch">Besuch &amp; Kontakt</a><a href="#pflege-entdecken">Pflege</a><a class="mobil-extra" href="#fragen">Fragen</a>
       <a class="nur-mobil" href="tel:+4922089337181">Anrufen · 02208 9337181</a>
     </nav>
   </div>
@@ -536,11 +617,11 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
       <div class="hero-zeiten"><div class="status" id="status"><i></i><span>Mo–Fr 10–19 · Sa 10–18 · So 10–15 Uhr</span></div><span class="zeiten-kurz">Mo–Fr 10–19 · Sa 10–18 · So 10–15 Uhr</span></div>
       <div class="eyebrow">Sonnenstudio · Niederkassel-Rheidt</div>
       <h1>Deine <em class="gold">Auszeit</em> in Rheidt.</h1>
-      <p>Gepflegte Ergoline-Sonnenbänke, persönliche Beratung und eine Lounge zum Ankommen – mitten in Rheidt, mit Parkplätzen direkt vor der Tür.</p>
+      <p>Ergoline-Sonnenbänke, Beauty-Anwendungen und persönliche Beratung – mitten in Niederkassel-Rheidt.</p>
       <div class="actions">
         <a class="btn btn-gold" href="tel:+4922089337181">Anrufen</a>
         <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sonnencenter+Rheidt+Marktstra%C3%9Fe+33+53859+Niederkassel" target="_blank" rel="noopener">Route planen</a>
-      </div>
+      <a class="btn btn-line" href="#erster-besuch">Dein erster Besuch</a></div>
 
     </div>
   </section>
@@ -555,13 +636,8 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
         <div class="eyebrow">Willkommen</div>
         <h2>Gepflegt, persönlich, <em class="gold">entspannt.</em></h2>
         <div class="ornament"><span>✦</span></div>
-        <p>Im Sonnencenter Rheidt nehmen wir uns Zeit für dich. Du kommst zum ersten Mal? Wir beraten dich persönlich zu Bank und Besonnungszeit und finden gemeinsam den passenden Einstieg. Danach wartet ein Kaffee in der Lounge.</p>
-        <div class="vorteile">
-          <div><b>Beratung</b><span>Persönlich zu Hauttyp, Bank und Besonnungszeit</span></div>
-          <div><b>Sauberkeit</b><span>Jede Bank wird nach jeder Besonnung gereinigt</span></div>
-          <div><b>Spontan</b><span>Kein Termin nötig – einfach vorbeikommen</span></div>
-          <div><b>Bequem</b><span>Eigene Parkplätze direkt vor der Tür</span></div>
-        </div>
+        <p>Im Sonnencenter Rheidt nehmen wir uns Zeit für dich – für deine Fragen, eine persönliche Beratung und deinen passenden Einstieg.</p>
+
       </div>
       <div class="rahmenbild"><img src="img/empfang.jpg" alt="Empfang mit Theke, Taschenregal und Lounge-Sesseln im Sonnencenter Rheidt" loading="lazy"></div>
     </div>
@@ -570,12 +646,12 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
   <section class="erstbesuch" id="erster-besuch">
     <div class="wrap">
       <div class="center kopf"><div class="eyebrow">Neu bei uns?</div><h2>Dein erster Besuch <em class="gold">in vier Schritten</em></h2><div class="ornament"><span>✦</span></div>
-        <p>Keine Sorge, wenn du noch nie im Sonnenstudio warst – wir nehmen uns Zeit und erklären dir alles in Ruhe.</p></div>
+        <p>So läuft dein Besuch bei uns ab.</p></div>
       <ol class="schritte">
-        <li><b>Ankommen</b><span>Parken direkt vor der Tür, reinkommen, durchatmen – ein Termin ist nicht nötig.</span></li>
+        <li><b>Ankommen</b><span>Komm während unserer Öffnungszeiten einfach vorbei – ohne Termin.</span></li>
         <li><b>Beratung</b><span>Wir sprechen über deinen Hauttyp und finden die passende Bank und Besonnungszeit für dich.</span></li>
         <li><b>Sonnen</b><span>Deine Kabine ist frisch gereinigt, Schutzbrille liegt bereit. Lehn dich zurück und genieß die Wärme.</span></li>
-        <li><b>Pflegen &amp; genießen</b><span>Danach ein Tipp zur passenden Pflege und, wenn du magst, ein Kaffee in unserer Lounge.</span></li>
+        <li><b>Pflegen &amp; genießen</b><span>Frag uns nach der passenden Pflege für danach.</span></li>
       </ol>
     </div>
   </section>
@@ -601,27 +677,27 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
           <div class="vk-text"><div class="eyebrow">Mo &amp; Do nach Termin</div><h3>Nageldesign</h3>
             <p>Maniküre und Shellac in deiner Wunschfarbe – glänzend und widerstandsfähig.</p>
             <ul><li>Maniküre</li><li>Shellac in vielen Farben</li><li>Termin nach Vereinbarung</li></ul>
-            <a class="btn btn-gold" href="tel:+4922089337181">Termin anfragen</a></div>
+            <div class="termin-wege"><a class="btn btn-gold" href="tel:+4922089337181">Termin telefonisch anfragen</a><a class="btn btn-line dunkel" href="mailto:sonnencenter-rheidt@outlook.de?subject=Terminanfrage%20Nageldesign">Per E-Mail anfragen</a></div></div>
         </article>
         <article class="vk" id="fusspflege">
           <div class="vk-feld"><span>Fußpflege</span></div>
           <div class="vk-text"><div class="eyebrow">Nach Termin</div><h3>Kosmetische Fußpflege</h3>
             <p>Eine wohltuende Auszeit für deine Füße – gepflegt, frisch und auf Wunsch mit Shellac.</p>
             <ul><li>Nägel kürzen und formen</li><li>Hornhaut sanft entfernen</li><li>Auf Wunsch mit Shellac</li></ul>
-            <a class="btn btn-gold" href="tel:+4922089337181">Termin anfragen</a></div>
+            <div class="termin-wege"><a class="btn btn-gold" href="tel:+4922089337181">Termin telefonisch anfragen</a><a class="btn btn-line dunkel" href="mailto:sonnencenter-rheidt@outlook.de?subject=Terminanfrage%20Fu%C3%9Fpflege">Per E-Mail anfragen</a></div></div>
         </article>
         <article class="vk" id="pressotherapie">
           <div class="vk-feld gold"><span>Pressotherapie</span></div>
           <div class="vk-text"><div class="eyebrow" id="presso-label">Neu im Studio</div><h3>Pressotherapie</h3>
             <p>30 Minuten zurücklehnen: Luftkammern massieren deine Beine sanft und rhythmisch.</p>
             <ul><li>30 Minuten Wohlfühlzeit</li><li>Auch als Gutschein</li><li>Wellness-Anwendung, keine medizinische Behandlung</li></ul>
-            <a class="btn btn-gold" href="tel:+4922089337181">Mehr erfahren</a></div>
+            <a class="btn btn-gold" href="tel:+4922089337181">Fragen? Ruf uns an</a></div>
         </article>
         <article class="vk">
           <img src="img/lounge-sofas.jpg" alt="Lounge mit grünen Samtsofas, goldenen Kissen und Palme im Fenster" loading="lazy">
           <div class="vk-text"><div class="eyebrow">Für alle Gäste</div><h3>Lounge &amp; Kaffee</h3>
             <p>Vor oder nach deinem Besuch: Setz dich auf unsere Samtsofas und genieß einen Kaffee.</p>
-            <ul><li>Samtsofas zum Ankommen</li><li>Kaffee ohne Eile</li><li>Parken direkt vor der Tür</li></ul>
+
             <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sonnencenter+Rheidt+Marktstra%C3%9Fe+33+53859+Niederkassel" target="_blank" rel="noopener">Route planen</a></div>
         </article>
         <article class="vk">
@@ -629,9 +705,21 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
           <div class="vk-text"><div class="eyebrow">seven suns</div><h3>Pflege &amp; Bronzer</h3>
             <p>Hochwertige Solarium-Kosmetik – wir finden mit dir das passende Produkt.</p>
             <ul><li>Beschleuniger und Bronzer</li><li>After-Tan-Pflege</li><li>Auch fürs Gesicht</li></ul>
-            <a class="btn btn-gold" href="#pflege">Produkte ansehen</a></div>
+            <a class="btn btn-gold" href="#pflege-entdecken">Produkte ansehen</a></div>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section class="produkte pflege-teaser" id="pflege-entdecken" aria-labelledby="pflege-teaser-titel">
+    <div class="wrap">
+      <div class="center kopf"><div class="eyebrow">Entdecke seven suns</div><h2 id="pflege-teaser-titel">Deine Pflege. <em class="gold">Dein Moment.</em></h2><div class="ornament"><span>✦</span></div><p>Direkt im Studio erhältlich – wir beraten dich gern.</p></div>
+      <div class="regal">
+        <figure><img src="img/7suns-stardust.jpg" alt="seven suns Stardust" loading="lazy"><figcaption><span>Bronzer · Glow</span><b>Stardust</b><p>Bronzer mit goldenen Schimmerpartikeln.</p></figcaption></figure>
+        <figure><img src="img/7suns-shine.jpg" alt="seven suns Shine Gesichtspflege" loading="lazy"><figcaption><span>Gesicht</span><b>Shine</b><p>Intensifier speziell fürs Gesicht.</p></figcaption></figure>
+        <figure><img src="img/7suns-97organic.jpg" alt="seven suns 97organic After Tan Lotion" loading="lazy"><figcaption><span>Nach dem Sonnen</span><b>97organic After Tan</b><p>Feuchtigkeitspflege nach dem Sonnen.</p></figcaption></figure>
+      </div>
+      <div class="center" style="margin-top:30px"><a class="btn btn-gold" href="#pflege" data-pflege-oeffnen>Alle Pflegeprodukte ansehen</a></div>
     </div>
   </section>
 
@@ -650,7 +738,7 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
             <h3>Suncard</h3>
             <p>Lade deine Suncard auf und sonn dich günstiger.</p>
             <ul><li>Dauerhaft 10 % mehr Guthaben</li><li>Aufladen direkt an der Theke</li><li>Bezahlen bei jedem Besuch</li></ul>
-            <a class="btn btn-gold" href="tel:+4922089337181">Fragen? Ruf uns an</a>
+            <div class="bonusrechner"><label for="aufladung">Dein Suncard-Bonus</label><input id="aufladung" type="range" min="10" max="150" step="5" value="50" aria-describedby="bonus-info"><div class="bonuswerte"><div>Aufladen<output id="auflade-wert" for="aufladung">50,00 €</output></div><div>Guthaben mit 10 % Bonus<output id="guthaben-wert" for="aufladung" aria-live="polite">55,00 €</output></div></div><small id="bonus-info">Rechenbeispiel zum regulären 10-%-Bonus. Aufladung im Studio. Keine Zahlung oder Buchung. Aktionsboni werden hier nicht zusätzlich eingerechnet.</small></div><a class="btn btn-gold" href="tel:+4922089337181">Fragen? Ruf uns an</a>
           </div>
         </article>
         <article class="vk" id="gutscheine">
@@ -666,47 +754,18 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
       </div>
     </div>
   </section>
-  
 
-  
 
-  <section class="film">
+
+
+  <section class="film" id="studiofilm-bereich">
     <div class="wrap">
       <div class="center"><div class="eyebrow">Ein Blick ins Studio</div><h2>Tür auf, <em class="gold">ankommen.</em></h2><div class="ornament"><span>✦</span></div></div>
       <div class="filmrahmen">
-        <video id="studiofilm" src="img/studio-film.mp4" poster="img/studio-film.jpg" muted loop playsinline preload="none" aria-label="Kurzer Film: Eingangstür mit Logo, dann Rundgang durch Empfang, Kabinen und Nagelstudio"></video>
+        <video id="studiofilm" controls src="img/studio-film.mp4" poster="img/studio-film.jpg" muted loop playsinline preload="none" aria-label="Kurzer Film: Eingangstür mit Logo, dann Rundgang durch Empfang, Kabinen und Nagelstudio"></video>
       </div>
     </div>
   </section>
-
-  <section class="produkte" id="pflege">
-    <div class="wrap">
-      <div class="center kopf"><div class="eyebrow">Pflege von seven suns</div><h2>Schön gepflegt <em class="gold">vor und nach dem Sonnen</em></h2><div class="ornament"><span>✦</span></div>
-        <p>Hochwertige Pflege von seven suns – direkt bei uns im Studio. Wir beraten dich gern, welches Produkt zu deiner Haut passt.</p></div>
-      <div class="tipps">
-        <div><b>Vorher</b><span>Haut reinigen, Make-up entfernen – keine Bodylotion oder Öle auf der Acrylscheibe.</span></div>
-        <div><b>Währenddessen</b><span>Beschleuniger oder Bronzer versorgen die Haut mit Feuchtigkeit.</span></div>
-        <div><b>Danach</b><span>After-Tan gibt Feuchtigkeit zurück – die Bräune bleibt länger schön.</span></div>
-      </div>
-      <div class="regal">
-        <figure><div class="pvid"><video class="autovideo" muted loop playsinline preload="none" poster="img/7suns-stardust-video.jpg" aria-label="Kurzer Produktfilm seven suns Stardust"><source src="img/7suns-stardust.mp4" type="video/mp4"></video><small>KI-Video</small></div><figcaption><span>Bronzer · Glow</span><b>Stardust</b><p>Bronzer mit goldenen Schimmerpartikeln für tiefe Bräune und Glow.</p></figcaption></figure>
-        <figure><div class="pvid"><video class="autovideo" muted loop playsinline preload="none" poster="img/7suns-tanthrill-video.jpg" aria-label="Kurzer Produktfilm seven suns Tan Thrill"><source src="img/7suns-tanthrill.mp4" type="video/mp4"></video><small>KI-Video</small></div><figcaption><span>Weißer Bronzer</span><b>Tan Thrill</b><p>Weißer Bronzer mit verzögerter Bräunung für Anspruchsvolle.</p></figcaption></figure>
-        <figure><div class="pvid"><video class="autovideo" muted loop playsinline preload="none" poster="img/7suns-americanglamour-video.jpg" aria-label="Kurzer Produktfilm seven suns American Glamour"><source src="img/7suns-americanglamour.mp4" type="video/mp4"></video><small>KI-Video</small></div><figcaption><span>Black Bronzer</span><b>American Glamour</b><p>Starker Black Bronzer für mittlere bis dunkle Haut.</p></figcaption></figure>
-        <figure><div class="pvid"><video class="autovideo" muted loop playsinline preload="none" poster="img/7suns-promqueen-video.jpg" aria-label="Kurzer Produktfilm seven suns Prom Queen"><source src="img/7suns-promqueen.mp4" type="video/mp4"></video><small>KI-Video</small></div><figcaption><span>Ultra Dark Bronzer</span><b>Prom Queen</b><p>Ultra-dunkler Bronzer für eine gleichmäßige, lange Bräune.</p></figcaption></figure>
-        <figure><div class="pvid"><video class="autovideo" muted loop playsinline preload="none" poster="img/7suns-purecharm-video.jpg" aria-label="Kurzer Produktfilm seven suns Pure Charm"><source src="img/7suns-purecharm.mp4" type="video/mp4"></video><small>KI-Video</small></div><figcaption><span>Gel-Accelerator</span><b>Pure Charm</b><p>Leichtes Gel für mehr Bräune, ohne zu beschweren.</p></figcaption></figure>
-        <figure><img src="img/7suns-tandelight.jpg" alt="seven suns Tan Delight" loading="lazy"><figcaption><span>Beschleuniger · Butter</span><b>Tan Delight</b><p>Beschleuniger als zarte Body Butter – ideal für Einsteiger.</p></figcaption></figure>
-        <figure><img src="img/7suns-shine.jpg" alt="seven suns Shine" loading="lazy"><figcaption><span>Gesicht</span><b>Shine</b><p>Sanfter Intensifier speziell fürs Gesicht.</p></figcaption></figure>
-        <figure><img src="img/7suns-code-bronzer.jpg" alt="seven suns CODE Bronzer for Men" loading="lazy"><figcaption><span>Für Männer · Bronzer</span><b>CODE Bronzer</b><p>Dunkler Bronzer für Männer mit mittlerer bis dunkler Haut.</p></figcaption></figure>
-        <figure><img src="img/7suns-code-intensifier.jpg" alt="seven suns CODE Intensifier for Men" loading="lazy"><figcaption><span>Für Männer · Beschleuniger</span><b>CODE Intensifier</b><p>Beschleuniger für Männer mit heller Haut.</p></figcaption></figure>
-        <figure><img src="img/7suns-97organic.jpg" alt="seven suns 97organic After Tan Lotion" loading="lazy"><figcaption><span>Nach dem Sonnen</span><b>97organic After Tan</b><p>Samtige Pflege nach dem Sonnen, mind. 97 % natürliche Inhaltsstoffe.</p></figcaption></figure>
-        <figure><div class="pvid"><video class="autovideo" muted loop playsinline preload="none" poster="img/7suns-goldglow-video.jpg" aria-label="Kurzer Produktfilm seven suns Gold und Glow"><source src="img/7suns-goldglow.mp4" type="video/mp4"></video><small>KI-Video</small></div><figcaption><span>Ampulle</span><b>Gold &amp; Glow</b><p>Tanning-Elixier in der Einzelampulle – genau richtig für eine Besonnung und ideal zum Ausprobieren.</p></figcaption></figure>
-        <figure class="tipp"><figcaption><span>Persönliche Beratung</span><b>Welches passt zu dir?</b><p>Ob Einsteiger oder Sonnenprofi: Wir finden mit dir das passende Produkt für deine Haut und deine Bank.</p><a class="btn btn-line dunkel" href="tel:+4922089337181">Frag uns</a></figcaption></figure>
-      </div>
-      <p class="center klein" style="margin-top:34px">Die Auswahl im Studio kann wechseln – frag einfach an der Theke nach.</p>
-    </div>
-  </section>
-
-  
 
   <section class="besuch" id="besuch">
     <div class="wrap">
@@ -724,7 +783,7 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
         <h3>So findest du uns</h3>
         <p>Marktstraße 33<br>53859 Niederkassel-Rheidt</p>
         <figure class="parkfilm">
-          <video id="parkfilm" class="autovideo" muted loop playsinline preload="none" poster="img/parkplatz.jpg" aria-label="Kurzer Film: Kundenparkplätze direkt vor dem Sonnencenter Rheidt in der Marktstraße 33">
+          <video id="parkfilm" controls muted loop playsinline preload="none" poster="img/parkplatz.jpg" aria-label="Kurzer Film: Kundenparkplätze direkt vor dem Sonnencenter Rheidt in der Marktstraße 33">
             <source src="img/parkplatz.mp4" type="video/mp4">
           </video>
           <figcaption>Unsere Kundenparkplätze – direkt vor der Tür</figcaption>
@@ -734,17 +793,51 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
       </div>
       <div class="infobox">
         <h3>Kontakt</h3>
+        <div class="kontakt-wege"><a class="btn btn-gold" href="tel:+4922089337181">Anrufen</a><a class="btn btn-line dunkel" href="mailto:sonnencenter-rheidt@outlook.de">E-Mail schreiben</a><a class="btn btn-line dunkel" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sonnencenter+Rheidt+Marktstra%C3%9Fe+33+53859+Niederkassel" target="_blank" rel="noopener">Route planen</a></div>
         <p>Telefon <a href="tel:+4922089337181">02208 9337181</a><br>E-Mail <a href="mailto:sonnencenter-rheidt@outlook.de">sonnencenter-rheidt@outlook.de</a></p>
-        <p class="klein">Für Nageldesign und Fußpflege vereinbarst du einfach telefonisch einen Termin. Auf die Sonnenbank kannst du jederzeit ohne Termin.</p>
+        <p class="klein">Termine für Nageldesign und Fußpflege: telefonisch oder per E-Mail. Verbindlich nach unserer Bestätigung.</p>
         <a class="btn btn-line dunkel" href="https://www.instagram.com/sonnencenter.rheidt" target="_blank" rel="noopener">Instagram</a>
       </div>
     </div>
   </section>
 
+  <section class="produkte" id="pflege">
+    <div class="wrap">
+      <div class="center kopf"><div class="eyebrow">Pflege von seven suns</div><h2>Schön gepflegt <em class="gold">vor und nach dem Sonnen</em></h2><div class="ornament"><span>✦</span></div>
+        <p>Hochwertige Pflege von seven suns – direkt bei uns im Studio. Wir beraten dich gern, welches Produkt zu deiner Haut passt.</p></div>
+      <div class="tipps">
+        <div><b>Vorher</b><span>Haut reinigen, Make-up entfernen – keine Bodylotion oder Öle auf der Acrylscheibe.</span></div>
+        <div><b>Währenddessen</b><span>Beschleuniger oder Bronzer versorgen die Haut mit Feuchtigkeit.</span></div>
+        <div><b>Danach</b><span>After-Tan gibt Feuchtigkeit zurück – die Bräune bleibt länger schön.</span></div>
+      </div>
+      <div class="regal">
+<figure><div class="pvid"><video class="autovideo" muted loop playsinline preload="none" poster="img/7suns-stardust-video.jpg" aria-label="Kurzer Produktfilm seven suns Stardust"><source src="img/7suns-stardust.mp4" type="video/mp4"></video><small>KI-Video</small></div><figcaption><span>Bronzer · Glow</span><b>Stardust</b><p>Bronzer mit goldenen Schimmerpartikeln für tiefe Bräune und Glow.</p></figcaption></figure>
+<figure><img src="img/7suns-shine.jpg" alt="seven suns Shine" loading="lazy"><figcaption><span>Gesicht</span><b>Shine</b><p>Sanfter Intensifier speziell fürs Gesicht.</p></figcaption></figure>
+<figure><img src="img/7suns-97organic.jpg" alt="seven suns 97organic After Tan Lotion" loading="lazy"><figcaption><span>Nach dem Sonnen</span><b>97organic After Tan</b><p>Samtige Pflege nach dem Sonnen, mind. 97 % natürliche Inhaltsstoffe.</p></figcaption></figure>
+      </div>
+      <details class="pflege-mehr"><summary>Alle Pflegeprodukte ansehen</summary><div class="regal">
+<figure><div class="pvid"><video class="autovideo" muted loop playsinline preload="none" poster="img/7suns-tanthrill-video.jpg" aria-label="Kurzer Produktfilm seven suns Tan Thrill"><source src="img/7suns-tanthrill.mp4" type="video/mp4"></video><small>KI-Video</small></div><figcaption><span>Weißer Bronzer</span><b>Tan Thrill</b><p>Weißer Bronzer mit verzögerter Bräunung für Anspruchsvolle.</p></figcaption></figure>
+<figure><div class="pvid"><video class="autovideo" muted loop playsinline preload="none" poster="img/7suns-americanglamour-video.jpg" aria-label="Kurzer Produktfilm seven suns American Glamour"><source src="img/7suns-americanglamour.mp4" type="video/mp4"></video><small>KI-Video</small></div><figcaption><span>Black Bronzer</span><b>American Glamour</b><p>Starker Black Bronzer für mittlere bis dunkle Haut.</p></figcaption></figure>
+<figure><div class="pvid"><video class="autovideo" muted loop playsinline preload="none" poster="img/7suns-promqueen-video.jpg" aria-label="Kurzer Produktfilm seven suns Prom Queen"><source src="img/7suns-promqueen.mp4" type="video/mp4"></video><small>KI-Video</small></div><figcaption><span>Ultra Dark Bronzer</span><b>Prom Queen</b><p>Ultra-dunkler Bronzer für eine gleichmäßige, lange Bräune.</p></figcaption></figure>
+<figure><div class="pvid"><video class="autovideo" muted loop playsinline preload="none" poster="img/7suns-purecharm-video.jpg" aria-label="Kurzer Produktfilm seven suns Pure Charm"><source src="img/7suns-purecharm.mp4" type="video/mp4"></video><small>KI-Video</small></div><figcaption><span>Gel-Accelerator</span><b>Pure Charm</b><p>Leichtes Gel für mehr Bräune, ohne zu beschweren.</p></figcaption></figure>
+<figure><img src="img/7suns-tandelight.jpg" alt="seven suns Tan Delight" loading="lazy"><figcaption><span>Beschleuniger · Butter</span><b>Tan Delight</b><p>Beschleuniger als zarte Body Butter – ideal für Einsteiger.</p></figcaption></figure>
+<figure><img src="img/7suns-code-bronzer.jpg" alt="seven suns CODE Bronzer for Men" loading="lazy"><figcaption><span>Für Männer · Bronzer</span><b>CODE Bronzer</b><p>Dunkler Bronzer für Männer mit mittlerer bis dunkler Haut.</p></figcaption></figure>
+<figure><img src="img/7suns-code-intensifier.jpg" alt="seven suns CODE Intensifier for Men" loading="lazy"><figcaption><span>Für Männer · Beschleuniger</span><b>CODE Intensifier</b><p>Beschleuniger für Männer mit heller Haut.</p></figcaption></figure>
+<figure><div class="pvid"><video class="autovideo" muted loop playsinline preload="none" poster="img/7suns-goldglow-video.jpg" aria-label="Kurzer Produktfilm seven suns Gold und Glow"><source src="img/7suns-goldglow.mp4" type="video/mp4"></video><small>KI-Video</small></div><figcaption><span>Ampulle</span><b>Gold &amp; Glow</b><p>Tanning-Elixier in der Einzelampulle – genau richtig für eine Besonnung und ideal zum Ausprobieren.</p></figcaption></figure>
+<figure class="tipp"><figcaption><span>Persönliche Beratung</span><b>Welches passt zu dir?</b><p>Ob Einsteiger oder Sonnenprofi: Wir finden mit dir das passende Produkt für deine Haut und deine Bank.</p><a class="btn btn-line dunkel" href="tel:+4922089337181">Frag uns</a></figcaption></figure>
+      </div></details>
+      <p class="center klein" style="margin-top:34px">Die Auswahl im Studio kann wechseln – frag einfach an der Theke nach.</p>
+    </div>
+  </section>
+
+
+
+
+
   <section class="faq" id="fragen">
     <div class="wrap">
       <div class="center"><div class="eyebrow">Häufige Fragen</div><h2>Gut zu <em class="gold">wissen</em></h2><div class="ornament"><span>✦</span></div></div>
-      <details><summary>Brauche ich einen Termin für die Sonnenbank?</summary><p>Nein, komm einfach während der Öffnungszeiten vorbei. Für Nägel und Fußpflege vereinbarst du einen Termin unter 02208 9337181.</p></details>
+      <details><summary>Brauche ich einen Termin für die Sonnenbank?</summary><p>Nein, komm einfach während der Öffnungszeiten vorbei. Für Nägel und Fußpflege fragst du deinen Termin <a href="tel:+4922089337181">telefonisch unter 02208 9337181</a> oder <a href="mailto:sonnencenter-rheidt@outlook.de">per E-Mail</a> an. Dein Termin steht nach unserer Bestätigung fest.</p></details>
       <details><summary>Ich war noch nie im Sonnenstudio – was erwartet mich?</summary><p>Wir beraten dich persönlich zu Hauttyp, Bank und Besonnungszeit und empfehlen dir zum Einstieg eine sanfte Bank.</p></details>
       <details><summary>Ab welchem Alter darf ich auf die Sonnenbank?</summary><p>Die Nutzung von Sonnenbänken ist in Deutschland gesetzlich erst ab 18 Jahren erlaubt.</p></details>
       <details><summary>Wie sauber ist das Studio?</summary><p>Jede Bank wird nach jeder Besonnung desinfiziert und gereinigt. Das Studio ist klimatisiert.</p></details>
@@ -774,7 +867,7 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
       <div class="eyebrow" style="color:var(--gold-hell)">Wir freuen uns auf dich</div>
       <h2>Komm einfach <em class="gold">vorbei.</em></h2>
       <div class="ornament" style="justify-content:center"><span>✦</span></div>
-      <p>Marktstraße 33 in Niederkassel-Rheidt – Parken direkt vor der Tür, Kaffee in der Lounge.</p>
+      <p>Du findest uns in der Marktstraße 33 in Niederkassel-Rheidt.</p>
       <div class="actions">
         <a class="btn btn-gold" href="tel:+4922089337181">02208 9337181</a>
         <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sonnencenter+Rheidt+Marktstra%C3%9Fe+33+53859+Niederkassel" target="_blank" rel="noopener">Route planen</a>
@@ -802,7 +895,7 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
   var S = window.STUDIO || {};
   var jetzt = new Date();
   function iso(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
-  var tp=(location.search.match(/[?&]testdatum=(\d{4}-\d\d-\d\d)/)||[])[1]; var heute = tp || iso(jetzt);
+  var tp=/^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? (location.search.match(/[?&]testdatum=(\d{4}-\d\d-\d\d)/)||[])[1] : null; var heute = tp || iso(jetzt);
   function uhr(z){ return z.replace(":00",""); }
   function esc(t){ var d=document.createElement("div"); d.textContent=t; return d.innerHTML; }
 
@@ -882,12 +975,7 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
     mn.querySelectorAll("a").forEach(function(a){ a.addEventListener("click",function(){ mn.classList.remove("offen"); mk.setAttribute("aria-expanded","false"); }); });
   }
 
-  /* Studiofilm: startet erst, wenn sichtbar; bei „weniger Bewegung“ nur Standbild */
-  var v=document.getElementById("studiofilm");
-  if(v && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window){
-    new IntersectionObserver(function(e){ e.forEach(function(x){ if(x.isIntersecting){ v.preload="auto"; v.play().catch(function(){}); } else { v.pause(); } }); },{threshold:.35}).observe(v);
-  } else if(v){ v.controls=true; }
-
+  /* Studiovideos werden vom Besucher selbst gestartet und pausiert. */
   /* Pressotherapie-Hinweis */
   var p=document.getElementById("presso-label"); if(p && heute<"2027-01-02") p.textContent="Ab 02.01.2027";
   var j=document.getElementById("jahr"); if(j) j.textContent=jetzt.getFullYear();
@@ -903,5 +991,6 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
  window.addEventListener("scroll",bald,{passive:true});window.addEventListener("resize",bald);pruefen();
 })();</script><script>(function(){var k=document.getElementById("kopf");if(!k)return;var t=null;function p(){t=null;k.classList.toggle("klein",(window.scrollY||0)>40);}addEventListener("scroll",function(){if(!t)t=setTimeout(p,60);},{passive:true});p();})();</script>
 <script data-goatcounter="https://sonnencenter-rheidt.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="studio-funktionen.js"></script>
 </body>
 </html>
