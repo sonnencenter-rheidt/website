@@ -5,7 +5,7 @@
    Öffnungszeiten werden regelmäßig mit dem Google-Profil abgeglichen.
    ============================================================ */
 window.STUDIO = {
-  stand: "2026-11-26",
+  stand: "2026-11-30",
 
   /* Reguläre Öffnungszeiten (0 = Sonntag … 6 = Samstag) – Quelle: Google-Profil */
   zeiten: {
@@ -29,7 +29,8 @@ window.STUDIO = {
     { von: "2026-12-04", bis: "2026-12-24", text: "Christmas Suncard: 49 € bezahlen, 60 € Guthaben erhalten – 04.12. bis 24.12.2026" },
     { von: "2026-12-07", bis: "2026-12-17", text: "Nägel vor den Feiertagen: letzte Termine bis Donnerstag, 17.12. – 02208 9337181" },
     { von: "2026-12-18", bis: "2027-01-01", text: "Feiertage: 24.12. und 31.12. 10–15 Uhr · 25.12., 26.12. und 01.01. geschlossen" },
-    { von: "2026-12-10", bis: "2027-01-31", text: "Neu ab 02.01.2027: Pressotherapie – 30 Minuten Wohlfühlzeit für deine Beine" }
+    { von: "2026-12-10", bis: "2027-01-01", text: "Neu ab 02.01.2027: Pressotherapie – 30 Minuten Wohlfühlzeit für deine Beine (Wellness-Anwendung, keine medizinische Behandlung)" },
+    { von: "2027-01-02", bis: "2027-01-31", text: "Neu bei uns: Pressotherapie – 30 Minuten Wohlfühlzeit für deine Beine (Wellness-Anwendung, keine medizinische Behandlung)" }
   ],
 
   /* Große Aktions-Kästen unter dem Startbild – erscheinen nur im Zeitraum von/bis.
