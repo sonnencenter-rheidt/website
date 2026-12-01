@@ -968,11 +968,11 @@ em.gold{color:var(--gold-tief);background:none}
   if(aSec&&aL&&ak.length){
     aL.innerHTML=ak.map(function(a){
       var b=a.bis.split("-");
-      var buchst="AKTION".split("").map(function(c,i){return '<i style="--n:'+i+'">'+c+'</i>';}).join(""); return '<article class="aktion"><div class="aktion-band"><span class="ab-wort" aria-label="Aktion">'+buchst+'</span><span class="ab-frist">Nur bis '+b[2]+"."+b[1]+"."+'</span></div><img src="'+esc(a.bild)+'" alt="'+esc(a.bildtext||a.titel)+'" loading="lazy"><div class="a-text"><div class="eyebrow">'+esc(a.kicker||"Aktion")+'</div><h3>'+esc(a.titel)+'</h3><p>'+esc(a.text)+'</p><span class="frist">'+esc(a.frist||("Nur bis "+b[2]+"."+b[1]+"."))+'</span><a class="btn btn-gold" href="tel:+4922089337181">'+esc(a.knopf||"Jetzt anrufen")+'</a></div></article>';
+      var buchst="AKTION".split("").map(function(c,i){return '<i style="--n:'+i+'">'+c+'</i>';}).join(""); return '<article class="aktion"><div class="aktion-band"><span class="ab-wort" aria-label="Aktion">'+buchst+'</span><span class="ab-frist">'+esc(a.band||("Nur bis "+b[2]+"."+b[1]+"."))+'</span></div><img src="'+esc(a.bild)+'" alt="'+esc(a.bildtext||a.titel)+'" loading="lazy"><div class="a-text"><div class="eyebrow">'+esc(a.kicker||"Aktion")+'</div><h3>'+esc(a.titel)+'</h3><p>'+esc(a.text)+'</p><span class="frist">'+esc(a.frist||("Nur bis "+b[2]+"."+b[1]+"."))+'</span><a class="btn btn-gold" href="tel:+4922089337181">'+esc(a.knopf||"Jetzt anrufen")+'</a></div></article>';
     }).join("");
     aSec.hidden=false;
     var ha=document.getElementById("hero-aktion"), ht=document.getElementById("hero-aktion-text");
-    if(ha&&ht){ var e0=ak[0].bis.split("-"); ht.textContent=ak[0].titel+" – nur bis "+e0[2]+"."+e0[1]+"."; ha.hidden=false; }
+    if(ha&&ht){ var e0=ak[0].bis.split("-"); ht.textContent=ak[0].titel+(ak[0].band?" – "+ak[0].band:" – nur bis "+e0[2]+"."+e0[1]+"."); ha.hidden=false; }
     var aks=[].slice.call(aL.querySelectorAll(".aktion"));
     var aT=null; function aPruefen(){aT=null;var h=window.innerHeight||document.documentElement.clientHeight;
       aks.forEach(function(x){var r=x.getBoundingClientRect(); if(r.top<h*0.85&&r.bottom>0) x.classList.add("sichtbar");});}

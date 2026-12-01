@@ -30,6 +30,7 @@ window.STUDIO = {
     { von: "2026-12-07", bis: "2026-12-17", text: "Nägel vor den Feiertagen: letzte Termine bis Donnerstag, 17.12. – 02208 9337181" },
     { von: "2026-12-18", bis: "2027-01-01", text: "Feiertage: 24.12. und 31.12. 10–15 Uhr · 25.12., 26.12. und 01.01. geschlossen" },
     { von: "2026-12-10", bis: "2027-01-01", text: "Neu ab 02.01.2027: Pressotherapie – 30 Minuten Wohlfühlzeit für deine Beine (Wellness-Anwendung, keine medizinische Behandlung)" },
+    { von: "2027-01-04", bis: "2027-01-11", text: "1 Jahr Sonnencenter: Jubiläums-Suncard am Montag, 11.01. – 50 € → 60 € · 100 € → 125 € · 200 € → 250 € Guthaben" },
     { von: "2027-01-02", bis: "2027-01-31", text: "Neu bei uns: Pressotherapie – 30 Minuten Wohlfühlzeit für deine Beine (Wellness-Anwendung, keine medizinische Behandlung)" }
   ],
 
@@ -38,7 +39,15 @@ window.STUDIO = {
   aktionen: [
     { von: "2026-12-04", bis: "2026-12-24", kicker: "Nur bis Heiligabend", titel: "Christmas Suncard",
       text: "Du bezahlst 49 € und erhältst insgesamt 60 € Sonnenguthaben – 11 € geschenkt. Vom 04.12. bis 24.12.2026 direkt bei uns im Studio. Gültig für alle Sonnenbänke.",
-      frist: "04.12. – 24.12.", bild: "img/aktion-christmas-suncard.jpg", bildtext: "Christmas Suncard im Sonnencenter Rheidt", knopf: "Fragen? Ruf uns an" }
+      frist: "04.12. – 24.12.", bild: "img/aktion-christmas-suncard.jpg", bildtext: "Christmas Suncard im Sonnencenter Rheidt", knopf: "Fragen? Ruf uns an" },
+    /* ENTWURF 01.12.2026 – Pressotherapie-Start (Preise von Sascha am 01.12. für Website/Mail freigegeben) */
+    { von: "2026-12-14", bis: "2027-01-31", kicker: "Neu ab Samstag, 02.01.2027", band: "Neu ab 02.01.", titel: "Pressotherapie",
+      text: "Ab Samstag, 02.01.2027: 30 Minuten zurücklehnen, während Luftkammern deine Beine sanft und rhythmisch massieren. Eine Anwendung (30 Minuten) 29 €, die 10er-Karte 239 € – 51 € weniger als zehn Einzelanwendungen. Auch eine schöne Geschenkidee als Gutschein. Termin telefonisch oder per E-Mail. Wellness-Anwendung, keine medizinische Behandlung.",
+      frist: "Neu ab 02.01.2027", bild: "img/lounge-sofas.jpg", bildtext: "Lounge mit grünen Samtsofas im Sonnencenter Rheidt", knopf: "Termin anfragen: 02208 9337181" },
+    /* ENTWURF 01.12.2026 – Jubiläums-Suncard Mo 11.01.2027 (Anzeige ab 04.01.) */
+    { von: "2027-01-04", bis: "2027-01-11", kicker: "1 Jahr unter neuer Leitung", titel: "Jubiläums-Suncard",
+      text: "Nur am Montag, 11.01.2027, von 10 bis 19 Uhr: 50 € aufladen und 60 € Sonnenguthaben erhalten, 100 € aufladen und 125 € erhalten oder 200 € aufladen und 250 € erhalten – bis zu 50 € Sonne geschenkt. Für deine bestehende oder eine neue Suncard (neue Karte zzgl. 5 € Pfand), direkt bei uns an der Theke. Parken direkt vor der Tür.",
+      frist: "Nur am Mo, 11.01.2027", bild: "img/aktion-jubilaeum-suncard.jpg", bildtext: "1 Jahr Sonnencenter Rheidt – Wir feiern am Montag, 11.01.", knopf: "Fragen? Ruf uns an" }
   ],
 
   /* Wenn gerade keine Aktion läuft */
