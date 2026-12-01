@@ -25,6 +25,7 @@ window.STUDIO = {
 
   /* Laufschrift oben – erscheint nur im Zeitraum von/bis */
   laufschrift: [
+    { von: "2026-12-02", bis: "2027-12-31", text: "Neu: unser Aktions-Newsletter – keine Aktion mehr verpassen, jetzt unten auf der Seite anmelden" },
     { von: "2026-11-26", bis: "2026-12-24", text: "Weihnachtsgeschenk gesucht? Gutscheine für Sonne, Nägel und Fußpflege – bei uns im Studio" },
     { von: "2026-12-04", bis: "2026-12-24", text: "Christmas Suncard: 49 € bezahlen, 60 € Guthaben erhalten – 04.12. bis 24.12.2026" },
     { von: "2026-12-07", bis: "2026-12-17", text: "Nägel vor den Feiertagen: letzte Termine bis Donnerstag, 17.12. – 02208 9337181" },
