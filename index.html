@@ -544,6 +544,7 @@ section[id],main[id],article[id]{scroll-margin-top:140px}@media (max-width:1024p
   .hero-aktion{border-radius:18px;flex-wrap:wrap;max-width:100%}
   .hero-aktion span{min-width:0;overflow-wrap:anywhere}
 }
+[data-modus][hidden]{display:none!important}.stufenrechner{margin:4px 0 20px;padding:22px;background:var(--creme);border:1px solid var(--linie);border-radius:14px}.stufenrechner label{display:block;font-weight:600}.stufenrechner input{width:100%;accent-color:var(--gold-tief);margin:18px 0}.st-zeile{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.st-zahl output{font-size:22px;color:var(--gold-tief);margin-left:6px}.abz{display:inline-block;padding:6px 16px;border-radius:999px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#2A2219;border:1px solid rgba(42,34,25,.25)}.abz-bronze{background:linear-gradient(135deg,#E3B48A,#B87A4A 55%,#D9A47A)}.abz-silber{background:linear-gradient(135deg,#F3F4F6,#B9BDC4 55%,#E6E8EB)}.abz-gold{background:linear-gradient(135deg,#F1DDA4,#C9A24F 55%,#EBD18F)}.abz-platin{background:linear-gradient(135deg,#F7F9FB,#9FA9B7 50%,#DCE2E9)}.st-gross{margin:14px 0 6px;display:flex;flex-direction:column;gap:2px}.st-gross span{color:var(--grau);font-size:14px}.st-gross output{display:block;font-family:var(--display);font-size:clamp(40px,9vw,52px);line-height:1.05;color:var(--gold-tief)}.st-gross b{color:var(--gold-tief);font-size:18px}.vk-text .st-anreiz{margin:10px 0 0;color:var(--tinte);font-weight:600}.stufenrechner small{display:block;margin-top:12px;color:var(--grau);line-height:1.5}.stufen-kacheln{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 24px}.kachel{padding:14px 14px 12px;border-radius:12px;color:#2A2219;border:1px solid rgba(42,34,25,.18);min-width:0}.kachel h4{margin:0 0 6px;font-family:var(--display);font-size:20px;font-weight:400}.vk-text .kachel p{margin:0;color:#2A2219;font-size:14px;line-height:1.55}
 .bonusrechner{margin:4px 0 24px;padding:22px;background:var(--creme);border:1px solid var(--linie);border-radius:14px}.bonusrechner label{display:block;font-weight:600}.bonusrechner input{width:100%;accent-color:var(--gold-tief);margin:18px 0}.bonuswerte{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}.bonuswerte output{display:block;font-size:28px;color:var(--gold-tief)}.bonusrechner small{display:block;margin-top:12px;color:var(--grau);line-height:1.5}.hero .actions .btn{flex-shrink:0}.vorschau-hinweis{padding:10px 22px;background:#F8F5EF;color:#594719;text-align:center;font-size:14px}.vorschau-hinweis a{margin-left:12px}.film-hinweis{text-align:center;color:var(--grau);font-size:15px}.hero .actions{row-gap:12px}@media(max-width:640px){.hero .actions .btn{font-size:12px;padding:13px 20px}}
 
 /* Designvariante: ruhige Beauty-Editorial-Gestaltung */
@@ -747,9 +748,25 @@ em.gold{color:var(--gold-tief);background:none}
           <div class="vk-text">
             <div class="eyebrow">Unsere Kundenkarte</div>
             <h3>Suncard</h3>
-            <p>Lade deine Suncard auf und sonn dich günstiger.</p>
-            <ul><li>Dauerhaft 10 % mehr Guthaben</li><li>Aufladen direkt an der Theke</li><li>Bezahlen bei jedem Besuch</li></ul>
-            <div class="bonusrechner"><label for="aufladung">Dein Suncard-Bonus</label><input id="aufladung" type="range" min="10" max="150" step="5" value="50" aria-describedby="bonus-info"><div class="bonuswerte"><div>Aufladen<output id="auflade-wert" for="aufladung">50,00 €</output></div><div>Guthaben mit 10 % Bonus<output id="guthaben-wert" for="aufladung" aria-live="polite">55,00 €</output></div></div><small id="bonus-info">Rechenbeispiel zum regulären 10-%-Bonus. Aufladung im Studio. Keine Zahlung oder Buchung. Aktionsboni werden hier nicht zusätzlich eingerechnet.</small></div><a class="btn btn-gold" href="tel:+4922089337181">Fragen? Ruf uns an</a>
+            <p data-modus="alt">Lade deine Suncard auf und sonn dich günstiger.</p>
+            <p data-modus="stufen" hidden>Je mehr du auflädst, desto mehr Sonne schenken wir dir – bis zu 40 € extra.</p>
+            <ul data-modus="alt"><li>Dauerhaft 10 % mehr Guthaben</li><li>Aufladen direkt an der Theke</li><li>Bezahlen bei jedem Besuch</li></ul>
+            <ul data-modus="stufen" hidden><li>Vier Stufen: Bronze, Silber, Gold und Platin</li><li>Je höher die Aufladung, desto mehr Bonus</li><li>Aufladen direkt an der Theke</li></ul>
+            <div class="stufenrechner" data-modus="stufen" hidden>
+              <label for="stufen-regler">Wie viel möchtest du aufladen?</label>
+              <input id="stufen-regler" type="range" min="20" max="200" step="10" value="50" aria-describedby="stufen-info">
+              <div class="st-zeile"><span class="st-zahl">Aufladen <output id="st-auflade" for="stufen-regler">50 €</output></span><span id="st-abzeichen" class="abz abz-silber">Silber</span></div>
+              <div class="st-gross" aria-live="polite"><span>Du bekommst</span><output id="st-guthaben" for="stufen-regler">56 €</output><b id="st-geschenkt">+6 € geschenkt</b></div>
+              <p id="st-anreiz" class="st-anreiz" aria-live="polite"></p>
+              <small id="stufen-info">Rechenbeispiel. Beträge dazwischen: Bonus der Stufe darunter · neue Karte zzgl. 5 € Pfand · Aufladung an der Theke. Keine Zahlung oder Buchung.</small>
+            </div>
+            <div class="stufen-kacheln" data-modus="stufen" hidden>
+              <div class="kachel abz-bronze"><h4>Bronze</h4><p>20 € → 22 €<br>30 € → 33 €<br>40 € → 44 €</p></div>
+              <div class="kachel abz-silber"><h4>Silber</h4><p>50 € → 56 €<br>60 € → 67 €<br>70 € → 79 €<br>80 € → 91 €<br>90 € → 103 €</p></div>
+              <div class="kachel abz-gold"><h4>Gold</h4><p>100 € → 115 €<br>150 € → 175 €</p></div>
+              <div class="kachel abz-platin"><h4>Platin</h4><p>200 € → 240 €</p></div>
+            </div>
+            <div class="bonusrechner" data-modus="alt"><label for="aufladung">Dein Suncard-Bonus</label><input id="aufladung" type="range" min="10" max="150" step="5" value="50" aria-describedby="bonus-info"><div class="bonuswerte"><div>Aufladen<output id="auflade-wert" for="aufladung">50,00 €</output></div><div>Guthaben mit 10 % Bonus<output id="guthaben-wert" for="aufladung" aria-live="polite">55,00 €</output></div></div><small id="bonus-info">Rechenbeispiel zum regulären 10-%-Bonus. Aufladung im Studio. Keine Zahlung oder Buchung. Aktionsboni werden hier nicht zusätzlich eingerechnet.</small></div><a class="btn btn-gold" href="tel:+4922089337181">Fragen? Ruf uns an</a>
           </div>
         </article>
         <article class="vk" id="gutscheine">
@@ -853,6 +870,7 @@ em.gold{color:var(--gold-tief);background:none}
       <details><summary>Ab welchem Alter darf ich auf die Sonnenbank?</summary><p>Die Nutzung von Sonnenbänken ist in Deutschland gesetzlich erst ab 18 Jahren erlaubt.</p></details>
       <details><summary>Wie sauber ist das Studio?</summary><p>Jede Bank wird nach jeder Besonnung desinfiziert und gereinigt. Das Studio ist klimatisiert.</p></details>
       <details><summary>Wo kann ich parken?</summary><p>Direkt vor der Tür auf unseren eigenen Kundenparkplätzen in der Marktstraße 33.</p></details>
+      <details data-modus="stufen" hidden><summary>Wie funktioniert die Suncard?</summary><p>Du lädst die Suncard an der Theke auf und bekommst je nach Betrag Bonus-Guthaben geschenkt: Bronze ab 20 €, Silber ab 50 €, Gold ab 100 €, Platin bei 200 €. Beträge dazwischen bekommen den Bonus der Stufe darunter. Eine neue Karte kostet zusätzlich 5 € Pfand.</p></details>
       <details><summary>Gibt es Gutscheine?</summary><p>Ja – Geschenkgutscheine mit frei wählbarem Betrag und die Suncard bekommst du direkt an der Theke.</p></details>
     </div>
   </section>

@@ -12,6 +12,17 @@
   document.querySelectorAll('[data-pflege-oeffnen]').forEach(function (a) {
     a.addEventListener('click', function () { document.querySelector('.pflege-mehr').open = true; });
   });
+  var testdatum = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? new URLSearchParams(location.search).get('testdatum') : null;
+  function berlinHeute() {
+    var t = {};
+    new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).forEach(function (p) { t[p.type] = p.value; });
+    return t.year + '-' + t.month + '-' + t.day;
+  }
+  // Suncard-Stufen gelten ab 01.01.2027, davor der bisherige 10-%-Rechner.
+  var stufenAktiv = (/^\d{4}-\d\d-\d\d$/.test(testdatum || '') ? testdatum : berlinHeute()) >= '2027-01-01';
+  document.querySelectorAll('[data-modus]').forEach(function (e) {
+    e.hidden = e.getAttribute('data-modus') !== (stufenAktiv ? 'stufen' : 'alt');
+  });
   var eingabe = document.getElementById('aufladung');
   var euro = new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR' });
   function rechnen() {
@@ -22,7 +33,30 @@
   }
   eingabe.addEventListener('input', rechnen);
   rechnen();
-  var testdatum = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? new URLSearchParams(location.search).get('testdatum') : null;
+
+  // Freigegebene Stufentabelle: Aufladung -> Bonus (Zwischenbetraege = Bonus der Stufe darunter)
+  var STUFEN = [[20, 2, 'Bronze'], [30, 3, 'Bronze'], [40, 4, 'Bronze'], [50, 6, 'Silber'], [60, 7, 'Silber'], [70, 9, 'Silber'], [80, 11, 'Silber'], [90, 13, 'Silber'], [100, 15, 'Gold'], [150, 25, 'Gold'], [200, 40, 'Platin']];
+  var NAECHSTE = { Bronze: 'Silber', Silber: 'Gold', Gold: 'Platin' };
+  var regler = document.getElementById('stufen-regler');
+  function stufenRechnen() {
+    var b = Number(regler.value), i = 0;
+    STUFEN.forEach(function (s, k) { if (s[0] <= b) i = k; });
+    var bonus = STUFEN[i][1], name = STUFEN[i][2], next = STUFEN[i + 1];
+    var abz = document.getElementById('st-abzeichen');
+    abz.textContent = name;
+    abz.className = 'abz abz-' + name.toLowerCase().replace('ü', 'ue');
+    document.getElementById('st-auflade').textContent = b + ' €';
+    document.getElementById('st-guthaben').textContent = (b + bonus) + ' €';
+    document.getElementById('st-geschenkt').textContent = '+' + bonus + ' € geschenkt';
+    var satz;
+    if (!next) satz = 'Das ist unsere höchste Stufe: Platin mit 40 € Sonne extra.';
+    else if (next[2] !== name) satz = 'Ab ' + next[0] + ' € bist du ' + next[2] + ' – dann schenken wir dir ' + next[1] + ' € Sonne.';
+    else satz = 'Mit ' + (next[0] - b) + ' € mehr bekommst du +' + (next[1] - bonus) + ' € extra.';
+    document.getElementById('st-anreiz').textContent = satz;
+    regler.setAttribute('aria-valuetext', b + ' € aufladen, ' + (b + bonus) + ' € Guthaben, Stufe ' + name);
+  }
+  regler.addEventListener('input', stufenRechnen);
+  stufenRechnen();
 
   function statusAktualisieren() {
     var teile = {};

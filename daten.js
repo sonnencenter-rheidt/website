@@ -31,7 +31,9 @@ window.STUDIO = {
     { von: "2026-12-18", bis: "2027-01-01", text: "Feiertage: 24.12. und 31.12. 10–15 Uhr · 25.12., 26.12. und 01.01. geschlossen" },
     { von: "2026-12-10", bis: "2027-01-01", text: "Neu ab 02.01.2027: Pressotherapie – 30 Minuten Wohlfühlzeit für deine Beine (Wellness-Anwendung, keine medizinische Behandlung)" },
     { von: "2027-01-04", bis: "2027-01-11", text: "1 Jahr Sonnencenter: Jubiläums-Suncard am Montag, 11.01. – 50 € → 60 € · 100 € → 125 € · 200 € → 250 € Guthaben" },
-    { von: "2027-01-02", bis: "2027-01-31", text: "Neu bei uns: Pressotherapie – 30 Minuten Wohlfühlzeit für deine Beine (Wellness-Anwendung, keine medizinische Behandlung)" }
+    { von: "2027-01-02", bis: "2027-01-31", text: "Neu bei uns: Pressotherapie – 30 Minuten Wohlfühlzeit für deine Beine (Wellness-Anwendung, keine medizinische Behandlung)" },
+    /* ENTWURF 01.12.2026 – Suncard-Stufen ab 01.01.2027, Anzeige nach dem Jubiläum */
+    { von: "2027-01-12", bis: "2027-01-31", text: "Neu: Suncard-Stufen Bronze, Silber, Gold und Platin – je mehr du auflädst, desto mehr Sonne schenken wir dir, bis zu 40 € extra" }
   ],
 
   /* Große Aktions-Kästen unter dem Startbild – erscheinen nur im Zeitraum von/bis.
@@ -47,7 +49,11 @@ window.STUDIO = {
     /* ENTWURF 01.12.2026 – Jubiläums-Suncard Mo 11.01.2027 (Anzeige ab 04.01.) */
     { von: "2027-01-04", bis: "2027-01-11", kicker: "1 Jahr unter neuer Leitung", titel: "Jubiläums-Suncard",
       text: "Nur am Montag, 11.01.2027, von 10 bis 19 Uhr: 50 € aufladen und 60 € Sonnenguthaben erhalten, 100 € aufladen und 125 € erhalten oder 200 € aufladen und 250 € erhalten – bis zu 50 € Sonne geschenkt. Für deine bestehende oder eine neue Suncard (neue Karte zzgl. 5 € Pfand), direkt bei uns an der Theke. Parken direkt vor der Tür.",
-      frist: "Nur am Mo, 11.01.2027", bild: "img/aktion-jubilaeum-suncard.jpg", bildtext: "1 Jahr Sonnencenter Rheidt – Wir feiern am Montag, 11.01.", knopf: "Fragen? Ruf uns an" }
+      frist: "Nur am Mo, 11.01.2027", bild: "img/aktion-jubilaeum-suncard.jpg", bildtext: "1 Jahr Sonnencenter Rheidt – Wir feiern am Montag, 11.01.", knopf: "Fragen? Ruf uns an" },
+    /* ENTWURF 01.12.2026 – Suncard-Stufen (Tabelle freigegeben SB-BUE-20261130-007), Anzeige 12.01.–31.01.2027 */
+    { von: "2027-01-12", bis: "2027-01-31", kicker: "Neu: Suncard-Stufen", titel: "Je mehr du auflädst, desto mehr Sonne",
+      text: "Unsere Suncard hat jetzt vier Stufen: Bronze, Silber, Gold und Platin. Zum Beispiel 50 € aufladen und 56 € erhalten, 100 € aufladen und 115 € erhalten oder 200 € aufladen und 240 € erhalten – bis zu 40 € Sonne geschenkt. Neue Karte zzgl. 5 € Pfand, Aufladung direkt bei uns an der Theke. Parken direkt vor der Tür.",
+      frist: "Ab 01.01.2027 bei uns", bild: "img/suncard.jpg", bildtext: "Suncard des Sonnencenter Rheidt in der Hand vor der Palmentapete", knopf: "Fragen? Ruf uns an" }
   ],
 
   /* Wenn gerade keine Aktion läuft */
