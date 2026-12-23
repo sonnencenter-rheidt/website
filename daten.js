@@ -49,18 +49,18 @@ window.STUDIO = {
       frist: "Neu ab 02.01.2027", bild: "img/lounge-sofas.jpg", bildtext: "Lounge mit grünen Samtsofas im Sonnencenter Rheidt", knopf: "Termin anfragen: 02208 9337181" },
     /* ENTWURF 01.12.2026 – Jubiläums-Suncard Mo 11.01.2027 (Anzeige ab 04.01.) */
     { von: "2027-01-04", bis: "2027-01-11", kicker: "1 Jahr unter neuer Leitung", titel: "Jubiläums-Suncard",
-      text: "Nur am Montag, 11.01.2027, von 10 bis 19 Uhr: 50 € aufladen und 60 € Sonnenguthaben erhalten, 100 € aufladen und 125 € erhalten oder 200 € aufladen und 250 € erhalten – bis zu 50 € Sonne geschenkt. Für deine bestehende oder eine neue Suncard (neue Karte zzgl. 5 € Pfand), direkt bei uns an der Theke. Parken direkt vor der Tür.",
+      text: "Nur am Montag, 11.01.2027, von 10 bis 19 Uhr: 50 € aufladen und 60 € Sonnenguthaben erhalten, 100 € aufladen und 125 € erhalten oder 200 € aufladen und 250 € erhalten – bis zu 50 € Sonne geschenkt. Für deine bestehende oder eine neue Suncard (neue Karte zzgl. 5 € Pfand), direkt bei uns an der Theke. Parken gleich um die Ecke.",
       frist: "Nur am Mo, 11.01.2027", bild: "img/aktion-jubilaeum-suncard.jpg", bildtext: "1 Jahr Sonnencenter Rheidt – Wir feiern am Montag, 11.01.", knopf: "Fragen? Ruf uns an" },
     /* ENTWURF 01.12.2026 – Suncard-Stufen (Tabelle freigegeben SB-BUE-20261130-007), Anzeige 12.01.–31.01.2027 */
     { von: "2027-01-12", bis: "2027-01-31", kicker: "Neu: Suncard-Stufen", titel: "Je mehr du auflädst, desto mehr Sonne",
-      text: "Unsere Suncard hat jetzt vier Stufen: Bronze, Silber, Gold und Platin. Zum Beispiel 50 € aufladen und 56 € erhalten, 100 € aufladen und 115 € erhalten oder 200 € aufladen und 240 € erhalten – bis zu 40 € Sonne geschenkt. Neue Karte zzgl. 5 € Pfand, Aufladung direkt bei uns an der Theke. Parken direkt vor der Tür.",
+      text: "Unsere Suncard hat jetzt vier Stufen: Bronze, Silber, Gold und Platin. Zum Beispiel 50 € aufladen und 56 € erhalten, 100 € aufladen und 115 € erhalten oder 200 € aufladen und 240 € erhalten – bis zu 40 € Sonne geschenkt. Neue Karte zzgl. 5 € Pfand, Aufladung direkt bei uns an der Theke. Parken gleich um die Ecke.",
       frist: "Ab 01.01.2027 bei uns", bild: "img/suncard.jpg", bildtext: "Suncard des Sonnencenter Rheidt in der Hand vor der Palmentapete", knopf: "Fragen? Ruf uns an" }
   ],
 
   /* Wenn gerade keine Aktion läuft */
   laufschrift_standard: [
     "Sonnen ohne Termin – einfach vorbeikommen",
-    "Parken direkt vor der Tür · Marktstraße 33",
+    "Parken gleich um die Ecke · Marktstraße 33",
     "Persönliche Beratung für Einsteiger",
     "Kaffee in unserer Lounge"
   ]
