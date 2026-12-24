@@ -31,7 +31,7 @@ window.STUDIO = {
     { von: "2026-12-07", bis: "2026-12-17", text: "Nägel vor den Feiertagen: letzte Termine bis Donnerstag, 17.12. – 02208 9337181" },
     { von: "2026-12-18", bis: "2027-01-01", text: "Feiertage: 24.12. und 31.12. 10–15 Uhr · 25.12., 26.12. und 01.01. geschlossen" },
     { von: "2026-12-10", bis: "2027-01-01", text: "Neu ab 02.01.2027: Pressotherapie – 30 Minuten Wohlfühlzeit für deine Beine (Wellness-Anwendung, keine medizinische Behandlung)" },
-    { von: "2027-01-04", bis: "2027-01-11", text: "1 Jahr Sonnencenter: Jubiläums-Suncard am Montag, 11.01. – 50 € → 60 € · 100 € → 125 € · 200 € → 250 € Guthaben" },
+    { von: "2027-01-04", bis: "2027-01-11", text: "1 Jahr Sonnencenter am Montag, 11.01.: Jubiläums-Suncard mit bis zu 50 € geschenkt · 5-€-Gutschein für alle ohne Suncard · 20 % auf alle Taschen und Accessoires (09.–11.01.)" },
     { von: "2027-01-02", bis: "2027-01-31", text: "Neu bei uns: Pressotherapie – 30 Minuten Wohlfühlzeit für deine Beine (Wellness-Anwendung, keine medizinische Behandlung)" },
     /* ENTWURF 01.12.2026 – Suncard-Stufen ab 01.01.2027, Anzeige nach dem Jubiläum */
     { von: "2027-01-12", bis: "2027-01-31", text: "Neu: Suncard-Stufen Bronze, Silber, Gold und Platin – je mehr du auflädst, desto mehr Sonne schenken wir dir, bis zu 40 € extra" }
@@ -48,8 +48,8 @@ window.STUDIO = {
       text: "Ab Samstag, 02.01.2027: 30 Minuten zurücklehnen, während Luftkammern deine Beine sanft und rhythmisch massieren. Eine Anwendung (30 Minuten) 29 €, die 10er-Karte 239 € – 51 € weniger als zehn Einzelanwendungen. Auch eine schöne Geschenkidee als Gutschein. Termin telefonisch oder per E-Mail. Wellness-Anwendung, keine medizinische Behandlung.",
       frist: "Neu ab 02.01.2027", bild: "img/lounge-sofas.jpg", bildtext: "Lounge mit grünen Samtsofas im Sonnencenter Rheidt", knopf: "Termin anfragen: 02208 9337181" },
     /* ENTWURF 01.12.2026 – Jubiläums-Suncard Mo 11.01.2027 (Anzeige ab 04.01.) */
-    { von: "2027-01-04", bis: "2027-01-11", kicker: "1 Jahr unter neuer Leitung", titel: "Jubiläums-Suncard",
-      text: "Nur am Montag, 11.01.2027, von 10 bis 19 Uhr: 50 € aufladen und 60 € Sonnenguthaben erhalten, 100 € aufladen und 125 € erhalten oder 200 € aufladen und 250 € erhalten – bis zu 50 € Sonne geschenkt. Für deine bestehende oder eine neue Suncard (neue Karte zzgl. 5 € Pfand), direkt bei uns an der Theke. Parken gleich um die Ecke.",
+    { von: "2027-01-04", bis: "2027-01-11", kicker: "1 Jahr unter neuer Leitung", titel: "Wir feiern Jubiläum",
+      text: "Am Montag, 11.01.2027, von 10 bis 19 Uhr feiern wir mit der Jubiläums-Suncard: 50 € aufladen und 60 € Sonnenguthaben erhalten, 100 € aufladen und 125 € erhalten oder 200 € aufladen und 250 € erhalten (neue Karte zzgl. 5 € Pfand). Du sonnst ohne Suncard? Dann schenken wir dir einen 5-€-Gutschein für deine nächste Besonnung ab 13 Minuten, einlösbar vom 12. bis 31.01., Montag bis Donnerstag. Gutschein nicht mit anderen Aktionen oder Suncard-Guthaben kombinierbar, keine Barauszahlung. Parken gleich um die Ecke.",
       frist: "Nur am Mo, 11.01.2027", bild: "img/aktion-jubilaeum-suncard.jpg", bildtext: "1 Jahr Sonnencenter Rheidt – Wir feiern am Montag, 11.01.", knopf: "Fragen? Ruf uns an" },
     /* ENTWURF 01.12.2026 – Suncard-Stufen (Tabelle freigegeben SB-BUE-20261130-007), Anzeige 12.01.–31.01.2027 */
     { von: "2027-01-12", bis: "2027-01-31", kicker: "Neu: Suncard-Stufen", titel: "Je mehr du auflädst, desto mehr Sonne",
