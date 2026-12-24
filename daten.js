@@ -51,6 +51,10 @@ window.STUDIO = {
     { von: "2027-01-04", bis: "2027-01-11", kicker: "1 Jahr unter neuer Leitung", titel: "Wir feiern Jubiläum",
       text: "Am Montag, 11.01.2027, von 10 bis 19 Uhr feiern wir mit der Jubiläums-Suncard: 50 € aufladen und 60 € Sonnenguthaben erhalten, 100 € aufladen und 125 € erhalten oder 200 € aufladen und 250 € erhalten (neue Karte zzgl. 5 € Pfand). Du sonnst ohne Suncard? Dann schenken wir dir einen 5-€-Gutschein für deine nächste Besonnung ab 13 Minuten, einlösbar vom 12. bis 31.01., Montag bis Donnerstag. Gutschein nicht mit anderen Aktionen oder Suncard-Guthaben kombinierbar, keine Barauszahlung. Parken gleich um die Ecke.",
       frist: "Nur am Mo, 11.01.2027", bild: "img/aktion-jubilaeum-suncard.jpg", bildtext: "1 Jahr Sonnencenter Rheidt – Wir feiern am Montag, 11.01.", knopf: "Fragen? Ruf uns an" },
+    /* Taschen 20 %, freigegeben 24.12.2026 */
+    { von: "2027-01-04", bis: "2027-01-11", kicker: "Zum Jubiläum", band: "09.–11.01.", titel: "20 % auf alle Taschen",
+      text: "Von Samstag, 09.01., bis Montag, 11.01.2027, bekommst du 20 % auf alle Taschen und Accessoires in unserem Regal, zum Beispiel auch auf Sonnenbrillen und Anhänger. Komm vorbei und such dir dein Lieblingsstück aus. Den Rabatt ziehen wir direkt an der Theke ab.",
+      frist: "Sa 09.01. – Mo 11.01.", bild: "img/aktion-taschen.jpg", bildtext: "Regal mit Handtaschen im Sonnencenter Rheidt", knopf: "Fragen? Ruf uns an" },
     /* ENTWURF 01.12.2026 – Suncard-Stufen (Tabelle freigegeben SB-BUE-20261130-007), Anzeige 12.01.–31.01.2027 */
     { von: "2027-01-12", bis: "2027-01-31", kicker: "Neu: Suncard-Stufen", titel: "Je mehr du auflädst, desto mehr Sonne",
       text: "Unsere Suncard hat jetzt vier Stufen: Bronze, Silber, Gold und Platin. Zum Beispiel 50 € aufladen und 56 € erhalten, 100 € aufladen und 115 € erhalten oder 200 € aufladen und 240 € erhalten – bis zu 40 € Sonne geschenkt. Neue Karte zzgl. 5 € Pfand, Aufladung direkt bei uns an der Theke. Parken gleich um die Ecke.",
