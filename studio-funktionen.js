@@ -31,8 +31,10 @@
     document.getElementById('guthaben-wert').textContent = euro.format(Math.round(cent * 1.1) / 100);
     eingabe.setAttribute('aria-valuetext', euro.format(cent / 100) + ' aufladen, ' + euro.format(Math.round(cent * 1.1) / 100) + ' Guthaben');
   }
+  if (eingabe) {
   eingabe.addEventListener('input', rechnen);
   rechnen();
+  }
 
   // Freigegebene Stufentabelle: Aufladung -> Bonus (Zwischenbetraege = Bonus der Stufe darunter)
   var STUFEN = [[20, 2, 'Bronze'], [30, 3, 'Bronze'], [40, 4, 'Bronze'], [50, 6, 'Silber'], [60, 7, 'Silber'], [70, 9, 'Silber'], [80, 11, 'Silber'], [90, 13, 'Silber'], [100, 15, 'Gold'], [150, 25, 'Gold'], [200, 40, 'Platin']];
@@ -55,8 +57,10 @@
     document.getElementById('st-anreiz').textContent = satz;
     regler.setAttribute('aria-valuetext', b + ' € aufladen, ' + (b + bonus) + ' € Guthaben, Stufe ' + name);
   }
+  if (regler) {
   regler.addEventListener('input', stufenRechnen);
   stufenRechnen();
+  }
 
   function statusAktualisieren() {
     var teile = {};
@@ -73,9 +77,12 @@
     var text = !zeit ? 'Heute geschlossen' : offen ? 'Heute bis ' + u(zeit[1]) + ' Uhr geöffnet' : minuten < m(zeit[0]) ? 'Heute ab ' + u(zeit[0]) + ' Uhr geöffnet' : 'Heute bereits geschlossen';
     if (sondertag) text += ' · ' + sondertag.name;
     var status = document.getElementById('status');
+    if (status) {
     status.querySelector('span').textContent = text;
     status.classList.toggle('zu', !offen);
+    }
     var kopf = document.getElementById('kopf-status');
+    if (!kopf) return;
     kopf.textContent = text;
     kopf.classList.toggle('zu', !offen);
   }

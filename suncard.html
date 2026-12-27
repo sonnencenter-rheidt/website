@@ -7,6 +7,7 @@
 <meta name="description" content="Suncard mit Bonus auf jede Aufladung und Geschenkgutscheine mit Wunschbetrag – im Sonnencenter Rheidt, Marktstraße 33, Niederkassel.">
 <link rel="canonical" href="https://sonnencenter-rheidt.de/suncard.html">
 <link rel="icon" href="img/logo-web.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta name="theme-color" content="#1D3A33">
 <meta property="og:title" content="Sonnencenter Rheidt – Dein Sonnenstudio in Niederkassel">
 <meta property="og:description" content="Ergoline-Sonnenbänke ohne Termin, Beratung, Nägel, Fußpflege und Lounge. Marktstraße 33, Niederkassel-Rheidt.">
@@ -85,14 +86,14 @@
             <div class="eyebrow">Das ganze Jahr</div>
             <h3>Gutscheine</h3>
             <p>Verschenk eine Auszeit – zum Geburtstag, als Dankeschön oder einfach so.</p>
-            <ul><li>Gültig für alle Leistungen</li><li>Sonne, Suncard, Nägel, Fußpflege</li><li>Direkt an der Theke erhältlich</li></ul>
+            <ul><li>Gültig für alle Leistungen</li><li>Sonne, Suncard, Nägel, Fußpflege, Pressotherapie</li><li>Direkt an der Theke erhältlich</li></ul>
             <a class="btn btn-gold" href="tel:+4922089337181">Jetzt anrufen</a>
           </div>
         </article>
       </div>
     </div>
   </section>
-<section class="weiter"><div class="wrap"><div class="eyebrow">Mehr entdecken</div><div class="ent-grid"><a class="ent" href="leistungen.html"><img src="img/bank-roehren.jpg" alt="" loading="lazy"><span class="ent-t"><h3>Sonnen &amp; Leistungen</h3><em>Ansehen →</em></span></a><a class="ent" href="pflege.html"><img src="img/7suns-alle.jpg" alt="" loading="lazy"><span class="ent-t"><h3>Sonnenpflege</h3><em>Ansehen →</em></span></a><a class="ent" href="besuch.html"><img src="img/parkplatz.jpg" alt="" loading="lazy"><span class="ent-t"><h3>Besuch &amp; Kontakt</h3><em>Ansehen →</em></span></a></div></div></section>
+<section class="weiter"><div class="wrap"><div class="eyebrow">Mehr entdecken</div><div class="ent-grid"><a class="ent" href="leistungen.html"><img src="img/bank-roehren.jpg" alt="" loading="lazy"><span class="ent-t"><h3>Sonnen &amp; Leistungen</h3><em>Ansehen →</em></span></a><a class="ent ent-hell" href="pflege.html"><img src="img/7suns-alle.jpg" alt="" loading="lazy"><span class="ent-t"><h3>Sonnenpflege</h3><em>Ansehen →</em></span></a><a class="ent" href="besuch.html"><img src="img/parkplatz.jpg" alt="" loading="lazy"><span class="ent-t"><h3>Besuch &amp; Kontakt</h3><em>Ansehen →</em></span></a></div></div></section>
 <section class="cta">
     <img src="img/aussen.jpg" alt="" loading="lazy">
     <div class="wrap">
@@ -162,7 +163,7 @@
       var d=s.datum.split("-"); return d[2]+"."+d[1]+". "+esc(s.name)+": "+(s.zeit? uhr(s.zeit[0])+"–"+uhr(s.zeit[1])+" Uhr":"geschlossen");
     }).join("<br>");
   }
-  var q=document.getElementById("quelle"); if(q&&S.stand){ var st=S.stand.split("-"); q.textContent="Abgeglichen mit unserem Google-Profil · Stand "+st[2]+"."+st[1]+"."+st[0]; }
+  var q=document.getElementById("quelle"); if(q&&S.stand){ var st=S.stand.split("-"); q.textContent="Abgeglichen mit unserem Google-Profil"; }
 
   /* Jetzt geöffnet? */
   var zHeute = sonder[heute] ? sonder[heute].zeit : Z[jetzt.getDay()];

@@ -617,3 +617,7 @@ em.gold{color:var(--gold-tief);background:none}
 .menu a[aria-current="page"]{color:#b8933f;font-weight:600}
 .weiter{padding-block:48px;text-align:center}
 .weiter .ent-grid{margin-top:20px}.weiter .ent{min-height:200px}
+/* Korrekturen 27.12.2026: Abstand Startbild-Knöpfe, Pfeil im Aktions-Hinweis, Lesbarkeit helle Kachel */
+.hero .ohne-termin{margin:6px 0 22px}
+@media (max-width:640px){.hero-aktion{flex-wrap:nowrap;border-radius:999px}.hero-aktion em{margin-left:auto;padding-right:6px}}
+.ent-hell::before{background:linear-gradient(180deg,rgba(14,30,26,.10) 10%,rgba(14,30,26,.86) 52%,rgba(14,30,26,.96) 100%)}

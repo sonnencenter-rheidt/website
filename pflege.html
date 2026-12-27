@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sonnenpflege von 7suns – Sonnencenter Rheidt</title>
-<meta name="description" content="7suns Bräunungs- und After-Tan-Pflege im Sonnencenter Rheidt – persönlich für deinen Hauttyp ausgesucht.">
+<title>Sonnenpflege von seven suns – Sonnencenter Rheidt</title>
+<meta name="description" content="seven suns Bräunungs- und After-Tan-Pflege im Sonnencenter Rheidt – persönlich für deinen Hauttyp ausgesucht.">
 <link rel="canonical" href="https://sonnencenter-rheidt.de/pflege.html">
 <link rel="icon" href="img/logo-web.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta name="theme-color" content="#1D3A33">
 <meta property="og:title" content="Sonnencenter Rheidt – Dein Sonnenstudio in Niederkassel">
 <meta property="og:description" content="Ergoline-Sonnenbänke ohne Termin, Beratung, Nägel, Fußpflege und Lounge. Marktstraße 33, Niederkassel-Rheidt.">
@@ -140,7 +141,7 @@
       var d=s.datum.split("-"); return d[2]+"."+d[1]+". "+esc(s.name)+": "+(s.zeit? uhr(s.zeit[0])+"–"+uhr(s.zeit[1])+" Uhr":"geschlossen");
     }).join("<br>");
   }
-  var q=document.getElementById("quelle"); if(q&&S.stand){ var st=S.stand.split("-"); q.textContent="Abgeglichen mit unserem Google-Profil · Stand "+st[2]+"."+st[1]+"."+st[0]; }
+  var q=document.getElementById("quelle"); if(q&&S.stand){ var st=S.stand.split("-"); q.textContent="Abgeglichen mit unserem Google-Profil"; }
 
   /* Jetzt geöffnet? */
   var zHeute = sonder[heute] ? sonder[heute].zeit : Z[jetzt.getDay()];
