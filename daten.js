@@ -46,7 +46,7 @@ window.STUDIO = {
     /* ENTWURF 01.12.2026 – Pressotherapie-Start (Preise von Sascha am 01.12. für Website/Mail freigegeben) */
     { von: "2026-12-14", bis: "2027-01-31", kicker: "Neu ab Samstag, 02.01.2027", band: "Neu ab 02.01.", titel: "Pressotherapie",
       text: "Ab Samstag, 02.01.2027: 30 Minuten zurücklehnen, während Luftkammern deine Beine sanft und rhythmisch massieren. Eine Anwendung (30 Minuten) 29 €, die 10er-Karte 239 € – 51 € weniger als zehn Einzelanwendungen. Auch eine schöne Geschenkidee als Gutschein. Termin telefonisch oder per E-Mail. Wellness-Anwendung, keine medizinische Behandlung.",
-      frist: "Neu ab 02.01.2027", bild: "img/lounge-sofas.jpg", bildtext: "Lounge mit grünen Samtsofas im Sonnencenter Rheidt", knopf: "Termin anfragen: 02208 9337181" },
+      frist: "Neu ab 02.01.2027", bild: "img/aktion-pressotherapie.jpg", bildtext: "Pressotherapie im Sonnencenter Rheidt: Person liegt entspannt mit Luftkammer-Hose und Entspannungsbrille im grün beleuchteten Raum", knopf: "Termin anfragen: 02208 9337181" },
     /* ENTWURF 01.12.2026 – Jubiläums-Suncard Mo 11.01.2027 (Anzeige ab 04.01.) */
     { von: "2027-01-04", bis: "2027-01-11", kicker: "1 Jahr unter neuer Leitung", titel: "Wir feiern Jubiläum",
       text: "Am Montag, 11.01.2027, von 10 bis 19 Uhr feiern wir mit der Jubiläums-Suncard: 50 € aufladen und 60 € Sonnenguthaben erhalten, 100 € aufladen und 125 € erhalten oder 200 € aufladen und 250 € erhalten (neue Karte zzgl. 5 € Pfand). Du sonnst ohne Suncard? Dann schenken wir dir einen 5-€-Gutschein für deine nächste Besonnung ab 13 Minuten, einlösbar vom 12. bis 31.01., Montag bis Donnerstag. Gutschein nicht mit anderen Aktionen oder Suncard-Guthaben kombinierbar, keine Barauszahlung. Parken gleich um die Ecke.",
