@@ -45,7 +45,7 @@ window.STUDIO = {
       frist: "04.12. – 24.12.", bild: "img/aktion-christmas-suncard.jpg", bildtext: "Christmas Suncard im Sonnencenter Rheidt", knopf: "Fragen? Ruf uns an" },
     /* ENTWURF 01.12.2026 – Pressotherapie-Start (Preise von Sascha am 01.12. für Website/Mail freigegeben) */
     { von: "2026-12-14", bis: "2027-01-31", kicker: "Neu ab Samstag, 02.01.2027", band: "Neu ab 02.01.", titel: "Pressotherapie",
-      text: "Ab Samstag, 02.01.2027: 30 Minuten zurücklehnen, während Luftkammern deine Beine sanft und rhythmisch massieren. Eine Anwendung (30 Minuten) 29 €, die 10er-Karte 239 € – 51 € weniger als zehn Einzelanwendungen. Auch eine schöne Geschenkidee als Gutschein. Termin telefonisch oder per E-Mail. Wellness-Anwendung, keine medizinische Behandlung.",
+      text: "Ab Samstag, 02.01.2027: 30 Minuten zurücklehnen, während Luftkammern deine Beine sanft und rhythmisch massieren – für ein angenehm leichtes Gefühl in den Beinen. Eine Anwendung (30 Minuten) 29 €, die 10er-Karte 239 € – 51 € weniger als zehn Einzelanwendungen. Auch eine schöne Geschenkidee als Gutschein. Termin telefonisch oder per E-Mail. Wellness-Anwendung, keine medizinische Behandlung.",
       frist: "Neu ab 02.01.2027", bild: "img/aktion-pressotherapie.jpg", bildtext: "Pressotherapie im Sonnencenter Rheidt: Person liegt entspannt mit Luftkammer-Hose und Entspannungsbrille im grün beleuchteten Raum", knopf: "Termin anfragen: 02208 9337181" },
     /* ENTWURF 01.12.2026 – Jubiläums-Suncard Mo 11.01.2027 (Anzeige ab 04.01.) */
     { von: "2027-01-04", bis: "2027-01-11", kicker: "1 Jahr unter neuer Leitung", titel: "Wir feiern Jubiläum",
