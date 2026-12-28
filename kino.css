@@ -76,7 +76,7 @@ cite{display:block;margin-top:14px;font:normal 14px var(--text);color:var(--leis
 
 @media(max-width:860px){
 
- .vorspann .reihe{display:none}.vorspann p{margin-bottom:0}.balken{justify-content:center;text-align:center;padding-bottom:84px}.balken span:last-child{display:none}
+ .vorspann .reihe{display:none}.vorspann p{margin-bottom:0}.balken{justify-content:center;text-align:center}.balken span:last-child{display:none}
  .trailer,.programm,.zitate{grid-template-columns:minmax(0,1fr)}
  .trailer img{min-height:0;aspect-ratio:4/3}
  .plakate{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--rand)*-1);padding-inline:var(--rand);scroll-padding-inline:var(--rand)}
@@ -391,3 +391,35 @@ html{scroll-padding-top:74px}
  .pflege-titel{height:86svh}.pflege-titel>.pfilm{inset:0 0 16%}.pflege-titel>.pfilm small{bottom:auto;top:calc(var(--kh) + 8px)}
  .pflege-titel::after{background:linear-gradient(0deg,#000 18%,rgba(0,0,0,.78) 34%,transparent 58%)}
 }
+
+/* Von der bisherigen Website uebernommen: Status, Laufschrift, Begruessung, Produktstreifen, Newsletter */
+.lampe{display:inline-block;width:9px;height:9px;margin-right:10px;border-radius:50%;background:#a8763a}
+.lampe.an{background:#5fd38a;box-shadow:0 0 12px #5fd38a}
+.lauf{overflow:hidden;border-block:1px solid rgba(217,179,106,.3);background:#0d0a06}
+.lauf>div{display:flex;width:max-content;animation:laufen var(--dauer,60s) linear infinite}
+.lauf p{display:flex;margin:0;white-space:nowrap}
+.lauf span{padding:13px 0 13px 34px;font-size:15px;color:#ead9b4}
+.lauf span::after{content:"";display:inline-block;width:5px;height:5px;margin-left:34px;border-radius:50%;background:var(--gold);vertical-align:middle}
+@keyframes laufen{to{transform:translateX(-50%)}}
+.lauf:hover>div,.steht .lauf>div,.spur:hover>div,.spur:focus-within>div{animation-play-state:paused}
+.willkommen{padding:clamp(80px,11vw,160px) var(--rand);text-align:center;background:#000}
+.willkommen h2{font-size:clamp(38px,6.4vw,92px)}
+.willkommen p{max-width:52ch;margin:24px auto 32px;font-size:19px;color:#dcd2c0}
+.sterne{margin:4px 0 8px;font-size:26px;letter-spacing:6px;color:#f1bd55}
+.presse{text-align:center}.presse .zitate{text-align:left}.presse>.knopf{margin-top:48px}
+.streifen{padding:clamp(56px,7vw,100px) 0 clamp(40px,5vw,70px);background:#000;overflow:hidden}
+.streifen-kopf{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:10px 30px;padding:0 var(--rand) 34px}
+.streifen h2{font-size:clamp(32px,4vw,56px)}.streifen-kopf a{color:var(--gold)}
+.spur{display:flex;overflow-x:auto}.spur.laeuft{overflow:hidden}
+.spur>div{display:flex;flex:none;gap:14px;padding-right:14px}
+.spur.laeuft>div{animation:streifen 70s linear infinite}
+@keyframes streifen{to{transform:translateX(-100%)}}
+.spur a{flex:none;width:clamp(140px,14vw,200px);text-decoration:none;font-size:15px;color:#dcd2c0}
+.spur img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:4px;margin-bottom:10px;transition:filter .4s;filter:brightness(.88)}
+.spur a:hover img{filter:none}
+.streifen>small{display:block;padding:20px var(--rand) 0;font-size:13px;color:var(--leise)}
+.vorspann .reihe{flex-wrap:wrap}
+@media(max-width:860px){.vorspann .reihe{display:flex;margin-top:18px}.vorspann .reihe .knopf:not(.erstes){display:none}.vorspann p{margin-bottom:0}.kopf nav a,.kopf nav .nurmenue{padding:8px 0}}
+@media(prefers-reduced-motion:reduce){.lauf>div{width:auto}.lauf p{flex-wrap:wrap;white-space:normal}.lauf p+p{display:none}}
+@media(max-width:860px){.film{height:auto;min-height:calc(100svh - 72px);grid-template-rows:1fr auto auto}.leinwand{padding-top:calc(var(--kh) + 64px)}.balken{padding-block:12px}.lauf span{padding-block:10px}}
+@media(max-width:860px) and (max-height:700px){.vorspann h1{font-size:40px}}

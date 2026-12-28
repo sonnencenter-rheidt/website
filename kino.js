@@ -59,7 +59,7 @@
     const art = matchMedia("(max-aspect-ratio:1/1)").matches ? "h" : "q";
     film.poster = "img/kino-" + art + ".jpg";
     film.src = "img/kino-" + art + ".mp4";
-    const pause = $("pause"), beschriften = () => pause.textContent = film.paused ? "Film abspielen" : "Film anhalten";
+    const pause = $("pause"), beschriften = () => { pause.textContent = film.paused ? "Film abspielen" : "Film anhalten"; document.body.classList.toggle("steht", film.paused); };
     film.addEventListener("play", beschriften); film.addEventListener("pause", beschriften);
     pause.addEventListener("click", () => film.paused ? film.play().catch(() => {}) : film.pause());
     if (ruhig) { film.autoplay = false; film.pause(); beschriften(); } else film.play().catch(beschriften);
@@ -80,6 +80,32 @@
     $("sonder").after(p);
   }
   if (iso < "2027-01-02") document.querySelectorAll(".presso-start").forEach(e => e.textContent = "Ab 02.01.2027");
+
+  /* Offen oder zu? */
+  if ($("heute") && Z[1]) {
+    const min = d.getHours() * 60 + d.getMinutes(), m = t => +t.slice(0, 2) * 60 + +t.slice(3), uhr = t => t.replace(":00", "") + " Uhr";
+    const offen = heute && min >= m(heute[0]) && min < m(heute[1]);
+    let text = offen ? "Jetzt geöffnet bis " + uhr(heute[1]) : heute && min < m(heute[0]) ? "Heute geöffnet ab " + uhr(heute[0]) : "";
+    for (let i = 1; !text && i < 8; i++) {
+      const n = new Date(d.getFullYear(), d.getMonth(), d.getDate() + i), k = n.getFullYear() + "-" + String(n.getMonth() + 1).padStart(2, "0") + "-" + String(n.getDate()).padStart(2, "0");
+      const s = (S.sondertage || []).find(x => x.datum === k), z = s ? s.zeit : Z[n.getDay()];
+      if (z) text = "Wieder geöffnet " + (i === 1 ? "morgen" : T[n.getDay()]) + " ab " + uhr(z[0]);
+    }
+    $("heute").innerHTML = `<i class="lampe${offen ? " an" : ""}"></i><b>${text}</b>`;
+  }
+
+  /* Laufschrift unter dem Startfilm */
+  const zeilen = (S.laufschrift || []).filter(x => x.von <= iso && iso <= x.bis).map(x => x.text), lauf = $("lauf");
+  if (lauf && zeilen.length) {
+    const reihe = () => { const r = document.createElement("p"); zeilen.forEach(t => { const s = document.createElement("span"); s.textContent = t; r.append(s); }); return r; };
+    const zweite = reihe(); zweite.setAttribute("aria-hidden", "true");
+    lauf.firstElementChild.append(reihe(), zweite);
+    lauf.style.setProperty("--dauer", Math.max(40, zeilen.join(" ").length * .22) + "s"); lauf.hidden = false;
+  }
+
+  /* Produktstreifen laeuft endlos: Bilder einmal verdoppeln */
+  const spur = document.querySelector(".spur");
+  if (spur && !ruhig) { const z = spur.firstElementChild.cloneNode(true); z.setAttribute("aria-hidden", "true"); z.querySelectorAll("a").forEach(a => a.tabIndex = -1); spur.append(z); spur.classList.add("laeuft"); }
 
   /* Laufende Aktionen: Hinweis im Startfilm und im Menü, darunter als große Trailer */
   const aktionen = (S.aktionen || []).filter(x => x.von <= iso && iso <= x.bis);
