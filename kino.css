@@ -22,10 +22,6 @@ h2{font-size:clamp(34px,5vw,60px)}
 .balken{display:flex;justify-content:space-between;gap:20px;padding:18px var(--rand);font-size:14px;color:var(--leise)}
 .balken b{color:var(--licht);font-weight:600}
 .ton{position:absolute;z-index:3;right:var(--rand);top:16px;min-height:44px;padding:0 16px;border:0;border-radius:999px;background:rgba(0,0,0,.45);color:var(--licht);font:14px var(--text);cursor:pointer}
-.auftakt{position:absolute;inset:0;z-index:4;background:#000;display:grid;place-content:center;text-align:center;padding:20px;font:italic clamp(22px,3vw,34px)/1.4 var(--titel);color:var(--licht);pointer-events:none;animation:weg 3.4s ease-in both}
-.auftakt span{animation:rein 1.4s ease-out both}
-@keyframes rein{from{opacity:0;transform:scale(.96)}}
-@keyframes weg{0%,62%{opacity:1}100%{opacity:0;visibility:hidden}}
 
 /* Laufende Aktion */
 .trailer{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:var(--samt)}
@@ -37,12 +33,6 @@ h2{font-size:clamp(34px,5vw,60px)}
 .trailer p{max-width:52ch;margin:0 0 26px;color:#dcd8cb}
 
 /* Szenen mit Untertiteln */
-.szene{position:relative;height:100svh;min-height:520px;overflow:hidden;background:#000;border-block:clamp(26px,7vh,76px) solid #000}
-.szene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.08) saturate(.92) brightness(.82)}
-.szene::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(0deg,rgba(0,0,0,.85),transparent)}
-.szene p{position:absolute;z-index:1;left:20px;right:20px;bottom:clamp(26px,6vh,64px);margin:auto;max-width:32em;text-align:center;font-size:clamp(20px,2.3vw,30px);line-height:1.4;text-wrap:balance;text-shadow:0 1px 3px #000,0 0 18px #000}
-.szene+.szene{border-top-width:0}
-@supports(animation-timeline:view()){.szene img{animation:fahrt linear both;animation-timeline:view()}@keyframes fahrt{from{transform:scale(1.18)}to{transform:scale(1)}}}
 
 /* Plakate */
 .saal{padding:clamp(70px,10vw,140px) var(--rand);max-width:1400px;margin:auto}
@@ -50,6 +40,7 @@ h2{font-size:clamp(34px,5vw,60px)}
 .plakate{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
 .plakat{position:relative;aspect-ratio:2/3;overflow:hidden;text-decoration:none;background:#1a1510;border-radius:4px;box-shadow:0 30px 60px -30px #000}
 .plakat img{width:100%;height:100%;object-fit:cover;filter:contrast(1.1) saturate(.9) brightness(.8);transition:transform 1.2s ease,filter .8s}
+.plakat img[src*="sonnen-offen"]{filter:contrast(1.05) brightness(1.02)}
 .plakat:hover img{transform:scale(1.05);filter:contrast(1.05) brightness(1)}
 .plakat::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(0deg,rgba(8,6,4,.96) 12%,transparent)}
 .plakat>span{position:absolute;z-index:1;inset:auto 0 0;padding:clamp(14px,2.2vw,30px);text-align:center}
@@ -97,7 +88,6 @@ cite{display:block;margin-top:14px;font:normal 14px var(--text);color:var(--leis
 :root{--kh:86px}
 html{scroll-padding-top:var(--kh)}
 .kopf{position:sticky;top:0;z-index:20;height:var(--kh);display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 var(--rand);background:#000}
-.kopf>a img{height:62px;width:auto}
 .kopf nav{display:flex;gap:clamp(14px,1.9vw,30px);font-size:14px}
 .kopf nav a{text-decoration:none;color:var(--leise);padding:12px 0;white-space:nowrap}
 .kopf nav a:hover,.kopf nav a[aria-current]{color:var(--licht)}
@@ -228,7 +218,6 @@ input[type=range]{width:100%;height:44px;margin:6px 0;accent-color:var(--gold)}
 
 @media(max-width:1080px){
  :root{--kh:70px}
- .kopf>a img{height:52px}
  .menue{display:block}
  .kopf nav{display:none;position:fixed;inset:var(--kh) 0 0;flex-direction:column;gap:0;padding:20px var(--rand) 110px;background:#000;overflow-y:auto}
  .kopf nav.offen{display:flex}
@@ -259,3 +248,33 @@ input[type=range]{width:100%;height:44px;margin:6px 0;accent-color:var(--gold)}
 }
 @media(max-width:860px){.rechts::after{background:linear-gradient(0deg,#000 22%,rgba(0,0,0,.72) 50%,rgba(0,0,0,.1) 78%)}}
 @media(min-width:861px){#suncard{align-items:start}#suncard>img{position:sticky;top:var(--kh)}}
+
+/* Logo und Kopf liegen frei auf dem Bild, beim Scrollen wird der Kopf schmal und dunkel */
+:root{--kh:128px}
+html{scroll-padding-top:74px}
+.kopf{position:fixed;left:0;right:0;height:var(--kh);background:linear-gradient(rgba(0,0,0,.72),transparent);transition:height .4s,background-color .4s}
+.marke{position:relative;z-index:2;flex:none}
+.marke img{height:96px;width:auto;filter:drop-shadow(0 0 22px rgba(255,186,92,.38));transition:height .4s}
+.kopf.klein{height:74px;background-color:rgba(6,5,4,.94)}
+.kopf.klein .marke img{height:54px}
+.kopf nav a{color:var(--licht);text-shadow:0 1px 8px rgba(0,0,0,.7)}
+.film{height:100svh}
+.ton{top:auto;bottom:clamp(24px,5vh,60px)}
+.titel{height:min(86svh,900px)}
+.recht-seite main{padding-top:calc(var(--kh) + 50px)}
+.abspann>img{height:150px}
+
+/* Auftakt: das Logo geht wie eine Sonne auf und wandert an seinen Platz */
+.auftakt{position:absolute;inset:0;z-index:4;background:#000;pointer-events:none;opacity:0;visibility:hidden}
+.auftakt::after{content:"";position:absolute;left:50%;top:50%;width:min(110vw,900px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(rgba(255,170,70,.34),transparent 62%)}
+
+/* Szenen: Bild voll sichtbar, Untertitel darunter im schwarzen Balken */
+.szene{background:#000;overflow:hidden}
+.szene>div{height:clamp(420px,82svh,980px);overflow:hidden}
+.szene img{width:100%;height:100%;object-fit:cover;filter:contrast(1.06) brightness(.92)}
+.szene p{margin:0 auto;padding:clamp(24px,4vh,40px) 20px clamp(44px,8vh,84px);max-width:34em;text-align:center;font-size:clamp(20px,2.1vw,28px);line-height:1.4;text-wrap:balance}
+.breit img{object-position:50% 100%}
+@supports(animation-timeline:view()){.szene img{animation:fahrt linear both;animation-timeline:view()}@keyframes fahrt{from{transform:scale(1.12)}to{transform:scale(1)}}}
+@media(max-width:1080px){:root{--kh:96px}.marke img{height:70px}.kopf nav{inset:0;padding-top:120px}.kopf.klein{height:70px}.kopf.klein .marke img{height:50px}.kopf.auf{height:96px;background:none}.menue{position:relative;z-index:2;background:rgba(0,0,0,.5)}}
+@media(max-width:860px){.ton{top:calc(var(--kh) + 4px);bottom:auto}.szene>div{height:70svh}.szene.breit>div{height:auto;aspect-ratio:4/3}.abspann>img{height:120px}}
+@media(prefers-reduced-motion:reduce){.szene img{animation:none!important}}

@@ -6,10 +6,36 @@
   const iso = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
   const ruhig = matchMedia("(prefers-reduced-motion:reduce)").matches;
 
+  /* Kopf wird beim Scrollen schmal */
+  const kopf = document.querySelector(".kopf"), schmal = () => kopf.classList.toggle("klein", scrollY > 60);
+  addEventListener("scroll", schmal, { passive: true }); schmal();
+
+  /* Auftakt auf der Startseite: Logo erscheint groß in der Mitte und wandert nach oben, einmal pro Besuch */
+  const vorhang = document.querySelector(".auftakt");
+  let gesehen = false;
+  try { gesehen = sessionStorage.getItem("auftakt"); sessionStorage.setItem("auftakt", "1"); } catch (e) {}
+  if (vorhang && !ruhig && !gesehen && scrollY < 60) {
+    const logo = document.querySelector(".marke"), start = () => {
+      const r = logo.getBoundingClientRect(), g = Math.min(innerWidth * .72, 560) / r.width;
+      const mitte = `translate(${innerWidth / 2 - r.left - r.width / 2}px,${innerHeight / 2 - r.top - r.height / 2}px)`;
+      logo.animate([
+        { transform: `${mitte} scale(${g * .94})`, opacity: 0, easing: "ease-out" },
+        { transform: `${mitte} scale(${g})`, opacity: 1, offset: .34 },
+        { transform: `${mitte} scale(${g * 1.02})`, opacity: 1, offset: .62, easing: "cubic-bezier(.6,0,.2,1)" },
+        { transform: "none", opacity: 1 }
+      ], { duration: 3600, fill: "backwards" });
+      vorhang.animate([{ opacity: 1, visibility: "visible" }, { opacity: 1, visibility: "visible", offset: .6 }, { opacity: 0, visibility: "visible" }], { duration: 3400 });
+      document.querySelectorAll(".kopf nav,.menue,.vorspann,.ton,.ruf").forEach(e => e.animate([{ opacity: 0 }, { opacity: 0, offset: .75 }, { opacity: 1 }], { duration: 4200 }));
+      const f = document.getElementById("film"); if (f) setTimeout(() => { f.currentTime = 0; }, 1900);
+    }, bild = logo.querySelector("img");
+    if (bild.complete) start(); else bild.addEventListener("load", start, { once: true });
+  }
+
   /* Menü am Handy */
   const menue = $("menueknopf"), nav = $("menue");
   const schalten = auf => {
     nav.classList.toggle("offen", auf);
+    menue.parentElement.classList.toggle("auf", auf);
     menue.setAttribute("aria-expanded", auf);
     menue.textContent = auf ? "Schließen" : "Menü";
     document.documentElement.style.overflow = auf ? "hidden" : "";
