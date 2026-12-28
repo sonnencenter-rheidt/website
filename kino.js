@@ -27,6 +27,7 @@
     vorhang.animate([{ opacity: 0, transform: "scale(.35)" }, { opacity: 1, transform: "none" }], { duration: 2300, easing: "ease-out", pseudoElement: "::after" });
     document.querySelectorAll(".kopf nav,.menue,.vorspann,.ton,.aktuell,.balken,.ruf").forEach(e => e.animate([{ opacity: 0 }, { opacity: 0, offset: .78 }, { opacity: 1 }], { duration: 5000 }));
     const f = document.getElementById("film"); if (f) setTimeout(() => { f.currentTime = 0; }, 2500);
+    addEventListener("scroll", () => { if (scrollY > 30) document.querySelectorAll(".marke,.auftakt,.kopf nav,.menue,.vorspann,.ton,.aktuell,.balken,.ruf").forEach(e => e.getAnimations().forEach(a => { if (!a.animationName) a.finish(); })); }, { passive: true });
   } else if (!ruhig) logo.classList.add("geht-auf");
 
   /* Im Abspann geht die Sonne noch einmal auf */
@@ -103,6 +104,27 @@
     q("a").textContent = a.knopf || "Anrufen: 02208 9337181";
     $("trailer").append(t);
   });
+
+  /* Pflege-Regal: angetipptes Produkt erscheint in der Vitrine */
+  const vitrine = $("vitrine");
+  if (vitrine) {
+    const tuben = [...document.querySelectorAll(".fach button")];
+    const zeige = (b, hin) => {
+      const film = $("v-film"), n = b.dataset.film;
+      tuben.forEach(t => t.setAttribute("aria-pressed", t === b));
+      $("v-art").textContent = b.querySelector("span").textContent;
+      $("v-name").textContent = b.querySelector("b").textContent;
+      $("v-text").textContent = b.querySelector("small").textContent;
+      if (!film.src.endsWith("/7suns-" + n + ".mp4")) {
+        film.poster = "img/7suns-" + n + "-video.jpg"; film.src = "img/7suns-" + n + ".mp4";
+        if (!ruhig) { film.play().catch(() => {}); vitrine.animate([{ opacity: .15 }, { opacity: 1 }], { duration: 700, easing: "ease-out" }); }
+      }
+      if (hin && vitrine.getBoundingClientRect().top < 60) vitrine.scrollIntoView({ behavior: ruhig ? "auto" : "smooth" });
+    };
+    tuben.forEach(b => b.addEventListener("click", () => zeige(b, true)));
+    $("v-weiter").addEventListener("click", () => zeige(tuben[(tuben.findIndex(t => t.getAttribute("aria-pressed") === "true") + 1) % tuben.length]));
+    zeige(tuben.find(t => t.dataset.film === "stardust"));
+  }
 
   /* Produktfilme laufen nur, solange sie zu sehen sind */
   const vs = document.querySelectorAll("video.autovideo");
