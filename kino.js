@@ -10,10 +10,10 @@
   const kopf = document.querySelector(".kopf"), schmal = () => kopf.classList.toggle("klein", scrollY > 60);
   addEventListener("scroll", schmal, { passive: true }); schmal();
 
-  /* Auftakt auf der Startseite: die Sonne im Logo geht auf, dann wandert das Logo nach oben. Einmal pro Besuch. */
+  /* Auftakt auf der Startseite: die Sonne im Logo geht auf, dann wandert das Logo nach oben. Nur beim Ankommen von aussen, ohne etwas im Browser zu speichern. */
   const logo = document.querySelector(".marke"), vorhang = document.querySelector(".auftakt");
   let gesehen = false;
-  if (vorhang) try { gesehen = sessionStorage.getItem("auftakt"); sessionStorage.setItem("auftakt", "1"); } catch (e) {}
+  if (vorhang) { const art = (performance.getEntriesByType("navigation")[0] || {}).type; gesehen = document.referrer.startsWith(location.origin) || art === "reload" || art === "back_forward"; }
   if (!ruhig && vorhang && !gesehen && scrollY < 60) {
     const r = logo.getBoundingClientRect(), g = Math.min(innerWidth * .78, 620) / r.width;
     const mitte = `translate(${innerWidth / 2 - r.left - r.width / 2}px,${innerHeight / 2 - r.top - r.height / 2}px)`;
