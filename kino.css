@@ -423,3 +423,12 @@ html{scroll-padding-top:74px}
 @media(prefers-reduced-motion:reduce){.lauf>div{width:auto}.lauf p{flex-wrap:wrap;white-space:normal}.lauf p+p{display:none}}
 @media(max-width:860px){.film{height:auto;min-height:calc(100svh - 72px);grid-template-rows:1fr auto auto}.leinwand{padding-top:calc(var(--kh) + 64px)}.balken{padding-block:12px}.lauf span{padding-block:10px}}
 @media(max-width:860px) and (max-height:700px){.vorspann h1{font-size:40px}}
+
+/* Suncard-Titel: Karten haben oben ihren festen Platz, der Titel beginnt immer darunter */
+@media(max-width:860px){
+ .karten-titel{--b:min(100vw,56svh);height:auto;min-height:86svh}
+ .karten{bottom:auto;height:calc(var(--kh) + var(--b)*.72)}
+ .karte.gut{width:calc(var(--b)*.76);right:calc(50% - var(--b)*.46);top:calc(var(--kh) + var(--b)*.05)}
+ .karte.sun{width:calc(var(--b)*.7);right:calc(50% - var(--b)*.36);top:calc(var(--kh) + var(--b)*.17)}
+ .karten-titel>div{padding-top:calc(var(--kh) + var(--b)*.76)}
+}
