@@ -25,9 +25,9 @@
     const art = matchMedia("(max-aspect-ratio:1/1)").matches ? "h" : "q";
     film.poster = "img/kino-" + art + ".jpg";
     film.src = "img/kino-" + art + ".mp4";
-    const beschriften = () => $("pause").textContent = film.paused ? "Film abspielen" : "Film anhalten";
+    const pause = $("pause"), beschriften = () => pause.textContent = film.paused ? "Film abspielen" : "Film anhalten";
     film.addEventListener("play", beschriften); film.addEventListener("pause", beschriften);
-    $("pause").addEventListener("click", () => film.paused ? film.play().catch(() => {}) : film.pause());
+    pause.addEventListener("click", () => film.paused ? film.play().catch(() => {}) : film.pause());
     if (ruhig) { film.autoplay = false; film.pause(); beschriften(); } else film.play().catch(beschriften);
   }
 
