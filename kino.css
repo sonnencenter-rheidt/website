@@ -432,3 +432,10 @@ html{scroll-padding-top:74px}
  .karte.sun{width:calc(var(--b)*.7);right:calc(50% - var(--b)*.36);top:calc(var(--kh) + var(--b)*.17)}
  .karten-titel>div{padding-top:calc(var(--kh) + var(--b)*.76)}
 }
+
+/* Hauptmenue mit acht Punkten, Logo bleibt genau in der Mitte */
+@media(min-width:1241px){
+ .kopf nav{grid-template-columns:minmax(0,117fr) minmax(0,69fr) minmax(0,100fr) minmax(0,152fr) 226px minmax(0,53fr) minmax(0,158fr) minmax(0,107fr) minmax(0,120fr)}
+ .kopf nav a:nth-child(4){grid-column:auto}.kopf nav a:nth-child(5){grid-column:6}
+}
+@media(min-width:1241px) and (max-width:1420px){.kopf nav{font-size:13px}}@media(min-width:1241px) and (max-width:1320px){.kopf nav{font-size:12.5px}}
