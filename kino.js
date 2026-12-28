@@ -105,26 +105,6 @@
     $("trailer").append(t);
   });
 
-  /* Pflege-Regal: angetipptes Produkt erscheint in der Vitrine */
-  const vitrine = $("vitrine");
-  if (vitrine) {
-    const tuben = [...document.querySelectorAll(".fach button")];
-    const zeige = (b, hin) => {
-      const film = $("v-film"), n = b.dataset.film;
-      tuben.forEach(t => t.setAttribute("aria-pressed", t === b));
-      $("v-art").textContent = b.querySelector("span").textContent;
-      $("v-name").textContent = b.querySelector("b").textContent;
-      $("v-text").textContent = b.querySelector("small").textContent;
-      if (!film.src.endsWith("/7suns-" + n + ".mp4")) {
-        film.poster = "img/7suns-" + n + "-video.jpg"; film.src = "img/7suns-" + n + ".mp4";
-        if (!ruhig) { film.play().catch(() => {}); vitrine.animate([{ opacity: .15 }, { opacity: 1 }], { duration: 700, easing: "ease-out" }); }
-      }
-      if (hin && vitrine.getBoundingClientRect().top < 60) vitrine.scrollIntoView({ behavior: ruhig ? "auto" : "smooth" });
-    };
-    tuben.forEach(b => b.addEventListener("click", () => zeige(b, true)));
-    $("v-weiter").addEventListener("click", () => zeige(tuben[(tuben.findIndex(t => t.getAttribute("aria-pressed") === "true") + 1) % tuben.length]));
-    zeige(tuben.find(t => t.dataset.film === "stardust"));
-  }
 
   /* Produktfilme laufen nur, solange sie zu sehen sind */
   const vs = document.querySelectorAll("video.autovideo");

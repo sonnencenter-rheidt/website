@@ -351,26 +351,6 @@ html{scroll-padding-top:74px}
 .kopf:not(.klein)::before{content:"";position:absolute;z-index:-1;inset:0 0 -50px;pointer-events:none;background:radial-gradient(ellipse 340px 130px at 50% 30%,rgba(0,0,0,.72),transparent),linear-gradient(rgba(0,0,0,.6),transparent)}
 .marke::before,.marke::after{background:linear-gradient(90deg,#eba93a,transparent)}
 
-/* Pflege: Vitrine und beleuchtetes Regal */
-.pflegeseite{overflow:hidden}
-.vitrine{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center;margin:54px 0 60px;scroll-margin-top:90px}
-.vitrine .pvid{aspect-ratio:400/620;box-shadow:0 0 90px rgba(214,146,62,.28)}
-.vitrine h3{font-size:clamp(42px,6vw,88px);margin:6px 0 16px}
-.vitrine p{font-size:19px;max-width:40ch;margin:0;color:#dcd2c0}.vitrine .wann{color:var(--gold);font-size:17px}
-.vitrine .reihe{margin-top:30px}
-button.knopf{font:inherit;font-weight:600;cursor:pointer}
-.tippen{font:italic 22px/1.3 var(--titel);color:var(--gold)!important}
-.regalwand{display:flex;flex-wrap:wrap;gap:48px 0;margin-top:26px}
-.fach{flex:var(--n) 1 calc(var(--n)*15%);min-width:0}
-.fach ul{list-style:none;margin:0;padding:26px 6px 0;display:flex;justify-content:space-evenly;align-items:flex-end;border-bottom:5px solid #b98234;background:radial-gradient(ellipse 72% 96% at 50% 100%,rgba(233,160,66,.62),rgba(120,70,20,.3) 55%,transparent 78%);box-shadow:0 16px 26px -12px rgba(233,160,66,.4)}
-.fach button{display:block;padding:0 4px;border:0;background:none;color:var(--licht);cursor:pointer;line-height:0}
-.fach img{height:clamp(170px,17vw,240px);width:auto;transition:transform .5s,filter .5s;filter:brightness(.86) drop-shadow(0 6px 8px rgba(0,0,0,.6));transform-origin:50% 100%}
-.fach button:hover img{transform:translateY(-6px);filter:brightness(1.05) drop-shadow(0 12px 10px rgba(0,0,0,.6))}
-.fach button[aria-pressed=true] img{transform:scale(1.09);filter:brightness(1.12) drop-shadow(0 0 20px rgba(255,205,120,.85))}
-.fach [data-film=goldglow] img{height:clamp(140px,14vw,195px);padding-inline:14px}
-.fach button b,.fach button span,.fach button small{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.fach h3{margin-top:18px;text-align:center;font-size:23px;color:#ead9b4}
-.regalwand+.tipps{margin:80px 0 30px}
 
 /* Suncard: Karten auf der Buehne */
 .karten-titel{background:radial-gradient(ellipse 55% 75% at 72% 52%,#7a4a14,#2a1706 48%,#000 78%)}
@@ -391,14 +371,10 @@ button.knopf{font:inherit;font-weight:600;cursor:pointer}
 .stufen-kacheln .abz-gold{background:linear-gradient(135deg,#ffe9ab,#d79b35 55%,#f3cb71)}
 .stufen-kacheln .abz-platin{background:linear-gradient(135deg,#fff,#c6d2dc 55%,#f2f6f9)}
 @media(max-width:860px){
- .vitrine{grid-template-columns:minmax(0,1fr);gap:26px;margin:36px 0 44px}.vitrine .pvid{width:min(68vw,300px);margin:auto}.vitrine p{font-size:18px}
- .regalwand{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 14px}.fach.gross{grid-column:1/-1;order:-1}
- .fach img{height:clamp(118px,38vw,200px)}.fach.gross img{height:clamp(118px,36vw,200px)}.fach [data-film=goldglow] img{height:clamp(96px,31vw,160px)}.fach button{padding:0 1px}.fach h3{font-size:20px}
  .karten-titel{height:86svh;background:radial-gradient(ellipse 95% 45% at 55% 36%,#7a4a14,#2a1706 52%,#000 82%)}
  .karte.sun{width:72vw;right:9vw;top:29%;border-radius:14px}.karte.gut{width:78vw;right:3vw;top:17%}
  .stufen-kacheln{grid-template-columns:repeat(2,minmax(0,1fr))}.kachel p{font-size:16px}
 }
-.vitrine .knopf{font-size:15px}
 .karten-titel::after{background:linear-gradient(0deg,rgba(0,0,0,.55),transparent 22%)}
 .titel>img[src*="pflege-buehne"],.akt>img[src*="pflege-buehne"]{filter:none}
 @media(min-width:861px){.titel.rechts>img[src*="pflege-buehne"]{left:24%;width:76%}.titel.rechts:has(img[src*="pflege-buehne"])::after{background:linear-gradient(90deg,#000 24%,rgba(0,0,0,.45) 42%,transparent 58%)}}
