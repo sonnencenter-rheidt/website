@@ -3,16 +3,20 @@
 <title>Impressum – Sonnencenter Rheidt</title><meta name="robots" content="noindex">
 <link rel="icon" href="img/logo-web.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<style>
-body{margin:0;background:#FAF7F0;color:#2B2620;font-family:"Century Gothic","Avenir Next",Avenir,"Segoe UI",Arial,sans-serif;line-height:1.7;font-size:17px}
-.wrap{max-width:760px;margin:0 auto;padding:56px max(20px,env(safe-area-inset-left)) 80px}
-h1{font-family:"Bodoni 72","Bodoni MT",Didot,Georgia,serif;font-weight:400;font-size:44px;margin:0 0 8px}
-h2{font-family:"Bodoni 72","Bodoni MT",Didot,Georgia,serif;font-weight:400;font-size:24px;margin:32px 0 6px;color:#8A6A24}
-a{color:#8A6A24}.back{display:inline-block;margin-bottom:28px;text-decoration:none;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
-hr{width:56px;height:1px;border:0;background:#B08D3C;margin:16px 0 28px}
-</style></head><body><div class="wrap">
-<a class="back" href="/">← Zur Startseite</a>
-<h1>Impressum</h1><hr>
+<script src="daten.js"></script>
+<link rel="stylesheet" href="kino.css">
+<meta name="theme-color" content="#000000">
+</head>
+<body>
+<header class="kopf">
+  <a href="/"><img src="img/logo-glanz.svg" alt="Sonnencenter Rheidt, zur Startseite"></a>
+  <button class="menue" id="menueknopf" type="button" aria-expanded="false" aria-controls="menue">Menü</button>
+  <nav id="menue" aria-label="Hauptmenü">
+    <a href="leistungen.html">Leistungen</a><a href="pressotherapie.html">Pressotherapie</a><a href="pflege.html">Pflege</a><a href="suncard.html">Suncard &amp; Gutscheine</a><a href="hauttyp.html">Hauttyp-Check</a><a href="besuch.html">Besuch &amp; Kontakt</a><a class="nurmenue" href="besuch.html#newsletter">Newsletter</a>
+  </nav>
+</header>
+<main class="teil schmal recht">
+<h1>Impressum</h1>
 <h2>Angaben gemäß § 5 DDG</h2>
 <p>Sonnencenter Rheidt<br>Inhaber: Sascha Bodnar (Einzelunternehmen)<br>Marktstraße 33<br>53859 Niederkassel</p>
 <h2>Kontakt</h2>
@@ -23,5 +27,24 @@ hr{width:56px;height:1px;border:0;background:#B08D3C;margin:16px 0 28px}
 <p>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
 <h2>Hinweis</h2>
 <p>Die Nutzung von Sonnenbänken ist Personen unter 18 Jahren gesetzlich nicht gestattet. Pressotherapie ist eine Wellness-Anwendung und keine medizinische Behandlung.</p>
-</div><script data-goatcounter="https://sonnencenter-rheidt.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-</body></html>
+</main>
+
+<footer class="abspann" id="kontakt">
+  <h2>Die Hauptrolle spielst du</h2>
+  <div class="reihe"><a class="knopf" href="tel:+4922089337181">02208 9337181</a><a class="knopf leer" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sonnencenter+Rheidt+Marktstra%C3%9Fe+33+53859+Niederkassel" target="_blank" rel="noopener">Route planen</a></div>
+  <dl>
+    <dt>Drehort</dt><dd>Marktstraße 33<br>53859 Niederkassel-Rheidt</dd>
+    <dt>Parken</dt><dd>gleich um die Ecke</dd>
+    <dt>Fortsetzung</dt><dd><a href="https://www.instagram.com/sonnencenter.rheidt" target="_blank" rel="noopener">Instagram</a></dd>
+    <dt>Kritiken</dt><dd><a href="https://g.page/r/CUCSYFHP8uU-EBM/review" target="_blank" rel="noopener">Google-Bewertungen</a></dd>
+    <dt>Vorschau</dt><dd><a href="besuch.html#newsletter">Aktionen per E-Mail</a></dd>
+  </dl>
+  <img src="img/logo-glanz.svg" alt="Sonnencenter Rheidt">
+  <small class="rechtlich"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></small>
+</footer>
+<div class="ruf"><a class="knopf" href="tel:+4922089337181">Anrufen</a><a class="knopf leer" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sonnencenter+Rheidt+Marktstra%C3%9Fe+33+53859+Niederkassel" target="_blank" rel="noopener">Route</a></div>
+<script src="kino.js"></script>
+
+<script data-goatcounter="https://sonnencenter-rheidt.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

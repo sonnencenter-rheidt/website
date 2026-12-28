@@ -2,13 +2,13 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sonnencenter Rheidt – Sonnenstudio in Niederkassel-Rheidt</title>
 <meta name="description" content="Sonnenstudio in Niederkassel-Rheidt: gepflegte Ergoline-Sonnenbänke ohne Termin, persönliche Beratung, Maniküre &amp; Shellac, kosmetische Fußpflege und Lounge mit Kaffee. Marktstraße 33, eigene Parkplätze um die Ecke. Tel. 02208 9337181.">
 <link rel="canonical" href="https://sonnencenter-rheidt.de/">
 <link rel="icon" href="img/logo-web.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<meta name="theme-color" content="#1D3A33">
+<meta name="theme-color" content="#000000">
 <meta property="og:title" content="Sonnencenter Rheidt – Dein Sonnenstudio in Niederkassel">
 <meta property="og:description" content="Ergoline-Sonnenbänke ohne Termin, Beratung, Nägel, Fußpflege und Lounge. Marktstraße 33, Niederkassel-Rheidt.">
 <meta property="og:image" content="https://sonnencenter-rheidt.de/img/lounge.jpg">
@@ -28,217 +28,86 @@
 </script>
 <script>try{if("scrollRestoration" in history)history.scrollRestoration="manual";addEventListener("load",function(){if(!location.hash)scrollTo(0,0);});}catch(e){}</script>
 <script src="daten.js"></script>
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="kino.css">
 </head>
 <body>
-<div class="ticker" aria-label="Aktuelles"><div class="band" id="band"></div></div>
-
-<header class="top" id="kopf">
-  <div class="wrap kopf-reihe">
-    <div class="kopf-links"><span class="kopf-status" id="kopf-status"></span><a class="kopf-adresse" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sonnencenter+Rheidt+Marktstra%C3%9Fe+33+53859+Niederkassel" target="_blank" rel="noopener">Marktstraße 33 · Rheidt</a></div>
-    <button class="menuknopf" id="menuknopf" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span><b>Menü</b></button>
-    <a class="brand" href="/"><img src="img/logo-glanz.svg" alt="Logo Sonnencenter Rheidt"></a>
-    <div class="kopf-rechts">
-      <a class="btn btn-gold call" href="tel:+4922089337181" aria-label="Anrufen: 02208 9337181"><svg class="tel-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span class="tel-text">02208 9337181</span></a>
-    </div>
-  </div>
-  <div class="nav-reihe">
-    <nav class="menu" id="menu" aria-label="Hauptmenü">
-      <a class="mobil-extra" href="leistungen.html#erster-besuch">Erster Besuch</a><a href="leistungen.html">Sonnen</a>
-      <a href="suncard.html">Suncard</a><a href="suncard.html#gutscheine">Gutscheine</a><a href="leistungen.html#naegel">Nägel</a><a href="leistungen.html#fusspflege">Fußpflege</a><a href="pressotherapie.html">Pressotherapie</a><a href="#newsletter">Newsletter</a>
-      <a href="besuch.html">Besuch &amp; Kontakt</a><a href="pflege.html">Pflege</a><a class="mobil-extra" href="besuch.html#fragen">Fragen</a>
-      <a class="nur-mobil" href="tel:+4922089337181">Anrufen · 02208 9337181</a>
-    </nav>
-  </div>
+<header class="kopf">
+  <a href="/"><img src="img/logo-glanz.svg" alt="Sonnencenter Rheidt, zur Startseite"></a>
+  <button class="menue" id="menueknopf" type="button" aria-expanded="false" aria-controls="menue">Menü</button>
+  <nav id="menue" aria-label="Hauptmenü">
+    <a href="leistungen.html">Leistungen</a><a href="pressotherapie.html">Pressotherapie</a><a href="pflege.html">Pflege</a><a href="suncard.html">Suncard &amp; Gutscheine</a><a href="hauttyp.html">Hauttyp-Check</a><a href="besuch.html">Besuch &amp; Kontakt</a><a class="nurmenue" href="besuch.html#newsletter">Newsletter</a>
+  </nav>
 </header>
-
-<main id="start">
-<section class="hero" style="padding:0">
-    <div class="hero-show" aria-hidden="true"><img src="img/hero-lounge.jpg" srcset="img/hero-lounge-1080.jpg 1080w, img/hero-lounge.jpg 1690w" sizes="100vw" fetchpriority="high" alt=""><img src="img/bank-roehren.jpg" loading="lazy" alt=""><img src="img/7suns-alle.jpg" loading="lazy" alt=""><img src="img/empfang.jpg" loading="lazy" alt=""><img src="img/bank3.jpg" loading="lazy" alt=""><img src="img/naegel.jpg" loading="lazy" alt=""><img src="img/kaffee-tasse.jpg" loading="lazy" alt=""></div><div class="hero-punkte" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="sr" style="position:absolute;left:-9999px">Bilder aus dem Sonnencenter Rheidt: Lounge, Sonnenbänke, Sonnenpflege, Empfang, Nagelplatz</span>
-    <div class="wrap">
-      <a class="hero-aktion" id="hero-aktion" href="#aktionen" hidden><b>Aktion</b><span id="hero-aktion-text"></span><em>→</em></a>
-      <div class="hero-zeiten"><div class="status" id="status"><i></i><span>Mo–Fr 10–19 · Sa 10–18 · So 10–15 Uhr</span></div><span class="zeiten-kurz">Mo–Fr 10–19 · Sa 10–18 · So 10–15 Uhr</span></div>
-      <div class="eyebrow">Sonnenstudio · Niederkassel-Rheidt</div>
-      <h1>Deine <em class="gold">Auszeit</em> in Rheidt.</h1>
-      <p>Ergoline-Sonnenbänke, Beauty-Anwendungen und persönliche Beratung – mitten in Niederkassel-Rheidt.</p>
-      <p class="ohne-termin">Komm einfach vorbei – ohne Termin.</p>
-      <div class="actions">
-        <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sonnencenter+Rheidt+Marktstra%C3%9Fe+33+53859+Niederkassel" target="_blank" rel="noopener">Route planen</a>
-        <a class="btn btn-line" href="tel:+4922089337181">Anrufen</a>
-      <a class="btn btn-line" href="leistungen.html#erster-besuch">Dein erster Besuch</a></div>
-
+<main>
+<section class="film">
+  <div class="leinwand">
+    <video id="film" muted playsinline loop autoplay preload="auto" aria-label="Kurzer Film aus dem Sonnencenter Rheidt"></video>
+    <div class="auftakt" aria-hidden="true"><span>Das Sonnencenter Rheidt präsentiert</span></div>
+    <button class="ton" id="pause" type="button">Film anhalten</button>
+    <div class="vorspann">
+      <h1>Deine Auszeit in Rheidt</h1>
+      <p>Sonnenstudio in Niederkassel-Rheidt. Komm einfach vorbei, ohne Termin.</p>
+      <div class="reihe"><a class="knopf" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sonnencenter+Rheidt+Marktstra%C3%9Fe+33+53859+Niederkassel" target="_blank" rel="noopener">Route planen</a><a class="knopf leer" href="tel:+4922089337181">02208 9337181</a></div>
     </div>
-  </section>
-<section class="produkt-band" aria-label="Unsere Sonnenpflege"><div class="wrap pb-kopf"><b>Unsere Sonnenpflege · seven suns</b><a href="pflege.html">Alle Produkte →</a></div><div class="pb-spur"><a href="pflege.html#pflege"><img src="img/7suns-goldglow.jpg" alt="Gold &amp; Glow" loading="lazy"><span>Gold &amp; Glow</span></a><a href="pflege.html#pflege"><img src="img/7suns-americanglamour.jpg" alt="American Glamour" loading="lazy"><span>American Glamour</span></a><a href="pflege.html#pflege"><img src="img/7suns-promqueen.jpg" alt="Prom Queen" loading="lazy"><span>Prom Queen</span></a><a href="pflege.html#pflege"><img src="img/7suns-purecharm.jpg" alt="Pure Charm" loading="lazy"><span>Pure Charm</span></a><a href="pflege.html#pflege"><img src="img/7suns-stardust.jpg" alt="Stardust" loading="lazy"><span>Stardust</span></a><a href="pflege.html#pflege"><img src="img/7suns-tandelight.jpg" alt="Tan Delight" loading="lazy"><span>Tan Delight</span></a><a href="pflege.html#pflege"><img src="img/7suns-tanthrill.jpg" alt="Tan Thrill" loading="lazy"><span>Tan Thrill</span></a><a href="pflege.html#pflege"><img src="img/7suns-shine.jpg" alt="Shine" loading="lazy"><span>Shine</span></a><a href="pflege.html#pflege"><img src="img/7suns-code-bronzer.jpg" alt="Code Bronzer for Men" loading="lazy"><span>Code Bronzer for Men</span></a><a href="pflege.html#pflege"><img src="img/7suns-code-intensifier.jpg" alt="Code Intensifier for Men" loading="lazy"><span>Code Intensifier for Men</span></a><a href="pflege.html#pflege"><img src="img/7suns-97organic.jpg" alt="97 Organic After Tan" loading="lazy"><span>97 Organic After Tan</span></a><a tabindex="-1" aria-hidden="true" href="pflege.html#pflege"><img src="img/7suns-goldglow.jpg" alt="" aria-hidden="true" loading="lazy"><span>Gold &amp; Glow</span></a><a tabindex="-1" aria-hidden="true" href="pflege.html#pflege"><img src="img/7suns-americanglamour.jpg" alt="" aria-hidden="true" loading="lazy"><span>American Glamour</span></a><a tabindex="-1" aria-hidden="true" href="pflege.html#pflege"><img src="img/7suns-promqueen.jpg" alt="" aria-hidden="true" loading="lazy"><span>Prom Queen</span></a><a tabindex="-1" aria-hidden="true" href="pflege.html#pflege"><img src="img/7suns-purecharm.jpg" alt="" aria-hidden="true" loading="lazy"><span>Pure Charm</span></a><a tabindex="-1" aria-hidden="true" href="pflege.html#pflege"><img src="img/7suns-stardust.jpg" alt="" aria-hidden="true" loading="lazy"><span>Stardust</span></a><a tabindex="-1" aria-hidden="true" href="pflege.html#pflege"><img src="img/7suns-tandelight.jpg" alt="" aria-hidden="true" loading="lazy"><span>Tan Delight</span></a><a tabindex="-1" aria-hidden="true" href="pflege.html#pflege"><img src="img/7suns-tanthrill.jpg" alt="" aria-hidden="true" loading="lazy"><span>Tan Thrill</span></a><a tabindex="-1" aria-hidden="true" href="pflege.html#pflege"><img src="img/7suns-shine.jpg" alt="" aria-hidden="true" loading="lazy"><span>Shine</span></a><a tabindex="-1" aria-hidden="true" href="pflege.html#pflege"><img src="img/7suns-code-bronzer.jpg" alt="" aria-hidden="true" loading="lazy"><span>Code Bronzer for Men</span></a><a tabindex="-1" aria-hidden="true" href="pflege.html#pflege"><img src="img/7suns-code-intensifier.jpg" alt="" aria-hidden="true" loading="lazy"><span>Code Intensifier for Men</span></a><a tabindex="-1" aria-hidden="true" href="pflege.html#pflege"><img src="img/7suns-97organic.jpg" alt="" aria-hidden="true" loading="lazy"><span>97 Organic After Tan</span></a></div></section>
-<section class="aktionen" id="aktionen" hidden aria-label="Aktuelle Aktionen">
-    <div class="wrap" id="aktionsliste"></div>
-  </section>
-<section class="entdecken" id="entdecken"><div class="wrap"><div class="kopf center"><div class="eyebrow gross">Entdecke das Studio</div><h2>Alles für dein <em class="gold">Wohlgefühl</em></h2><div class="ornament"><span>✦</span></div><p>Sonne, Pflege, Nägel, Fußpflege und Pressotherapie – alles an einem Ort in Niederkassel-Rheidt.</p></div><div class="ent-grid"><a class="ent" href="leistungen.html"><img src="img/bank-roehren.jpg" alt="" loading="lazy"><span class="ent-t"><small>Ohne Termin</small><h3>Sonnen</h3><p>Gepflegte Ergoline-Bänke – wir beraten dich und finden die passende Bank.</p><em>Bänke &amp; erster Besuch →</em></span></a><a class="ent" href="suncard.html"><img src="img/suncard-kachel.jpg" alt="" loading="lazy"><span class="ent-t"><small>Mehr Sonne fürs Geld</small><h3>Suncard &amp; Gutscheine</h3><p>Guthaben aufladen, Bonus sichern – oder einen Gutschein verschenken.</p><em>Zur Suncard →</em></span></a><a class="ent ent-hell" href="pflege.html"><img src="img/7suns-alle.jpg" alt="" loading="lazy"><span class="ent-t"><small>seven suns</small><h3>Sonnenpflege</h3><p>Bräunungs- und After-Tan-Pflege, persönlich für deinen Hauttyp ausgesucht.</p><em>Produkte ansehen →</em></span></a><a class="ent" href="leistungen.html#naegel"><img src="img/naegel.jpg" alt="" loading="lazy"><span class="ent-t"><small>Nach Termin</small><h3>Nägel &amp; Fußpflege</h3><p>Maniküre, Shellac und kosmetische Fußpflege – in Ruhe und mit Zeit für dich.</p><em>Termin anfragen →</em></span></a><a class="ent" href="pressotherapie.html"><img src="img/aktion-pressotherapie.jpg" alt="" loading="lazy"><span class="ent-t"><small>Ab 02.01.2027</small><h3>Pressotherapie</h3><p>Entspannende Wellness-Anwendung für leichte Beine. Keine medizinische Behandlung.</p><em>Mehr erfahren →</em></span></a><a class="ent" href="besuch.html"><img src="img/parkplatz.jpg" alt="" loading="lazy"><span class="ent-t"><small>Marktstraße 33</small><h3>Besuch &amp; Kontakt</h3><p>Öffnungszeiten, Parken gleich um die Ecke und Antworten auf häufige Fragen.</p><em>So findest du uns →</em></span></a></div></div></section>
-<section class="intro" id="studio">
-    <div class="wrap">
-      <div>
-        <div class="eyebrow">Willkommen</div>
-        <h2>Gepflegt, persönlich, <em class="gold">entspannt.</em></h2>
-        <div class="ornament"><span>✦</span></div>
-        <p>Im Sonnencenter Rheidt nehmen wir uns Zeit für dich – für deine Fragen, eine persönliche Beratung und deinen passenden Einstieg.</p>
-
-      </div>
-      <div class="rahmenbild"><img src="img/empfang.jpg" alt="Empfang mit Theke, Taschenregal und Lounge-Sesseln im Sonnencenter Rheidt" loading="lazy"></div>
-    </div>
-  </section>
-<section class="stimmen center">
-    <div class="wrap">
-      <div class="eyebrow">Das sagen unsere Gäste</div>
-      <div class="note">4,9</div>
-      <div class="sterne" aria-label="4,9 von 5 Sternen">★★★★★</div>
-      <p>bei über 160 Bewertungen auf Google – danke an alle Gäste!</p>
-      <div class="zitate">
-        <blockquote><p>„Das Studio ist sehr sauber und sieht dazu auch wirklich einladend und gemütlich aus. Man hat sich Zeit für uns genommen, um uns zu beraten.“</p><cite>Google-Bewertung · Juni 2026</cite></blockquote>
-        <blockquote><p>„Wir wurden vor dem Bräunen sehr professionell beraten und haben uns sehr gut aufgehoben gefühlt. Es war wie ein Tag am Meer.“</p><cite>Google-Bewertung · Oktober 2026</cite></blockquote>
-        <blockquote><p>„Sehr gepflegt und sauber, super Atmosphäre! Dank Klimaanlage kann man das Sonnenstudio auch bei großer Hitze besuchen!“</p><cite>Google-Bewertung · August 2026</cite></blockquote>
-      </div>
-      <a class="btn btn-line dunkel" href="https://g.page/r/CUCSYFHP8uU-EBM/review" target="_blank" rel="noopener">Bewertung schreiben</a>
-    </div>
-  </section>
-<section class="aktionen" id="newsletter" aria-labelledby="newsletter-titel">
-    <div class="wrap" style="text-align:center;padding-block:28px">
-      <div class="eyebrow">Aktionen per E-Mail</div>
-      <h2 id="newsletter-titel">Keine Aktion verpassen</h2>
-      <p>Erfahre als Erste:r von unseren Aktionen – wie dem Jubiläum oder der Pressotherapie – direkt in deinem Postfach. Nur eine Mail pro Aktion, jederzeit abmeldbar.</p>
-      <a class="btn btn-gold" target="_blank" rel="noopener" href="https://5034fe22.sibforms.com/serve/MUIFAIKj6jpk5wfgAMc7cdr1F8idjc7Tx3WWxND7c6sEio-Ek49xVQMDNzuLRjqMF5xJrszkLcpL7QWU2R8Yd5XhdfMeTN9Kwg9JaBBP04G04tUp6M1f6Va_dTZWFcmOAGxTCy-u5SpK6bTQ7wDM0l9SX1e4jiH5xmuBWdlv0Y-9LjYeNbfQyGcIEPKIT4sgKSJH4mxMwKuKrT1GYg==">Für Aktionen anmelden</a>
-      <p><small>Das Brevo-Formular öffnet in einem neuen Tab. Diese Seite bleibt geöffnet. <a href="datenschutz.html#newsletter">Datenschutz zum Newsletter</a></small></p>
-    </div>
-  </section>
-<section class="cta">
-    <img src="img/aussen.jpg" alt="" loading="lazy">
-    <div class="wrap">
-      <div class="eyebrow" style="color:var(--gold-hell)">Wir freuen uns auf dich</div>
-      <h2>Komm einfach <em class="gold">vorbei.</em></h2>
-      <div class="ornament" style="justify-content:center"><span>✦</span></div>
-      <p>Du findest uns in der Marktstraße 33 in Niederkassel-Rheidt.</p>
-      <div class="actions">
-        <a class="btn btn-gold" href="tel:+4922089337181">02208 9337181</a>
-        <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sonnencenter+Rheidt+Marktstra%C3%9Fe+33+53859+Niederkassel" target="_blank" rel="noopener">Route planen</a>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div><img src="img/logo-glanz.svg" alt="Sonnencenter Rheidt"><div>Dein Sonnenstudio in Niederkassel-Rheidt.<br>Gepflegt, persönlich, entspannt.</div></div>
-    <div><h4>Besuch</h4>Marktstraße 33<br>53859 Niederkassel<br><a href="tel:+4922089337181">02208 9337181</a></div>
-    <div><h4>Folge uns</h4><a href="https://www.instagram.com/sonnencenter.rheidt" target="_blank" rel="noopener">Instagram</a><br><a href="https://g.page/r/CUCSYFHP8uU-EBM/review" target="_blank" rel="noopener">Google-Bewertungen</a></div>
-    <div class="unten"><span>© <span id="jahr">2026</span> Sonnencenter Rheidt</span><span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span></div>
   </div>
-</footer>
+  <div class="balken"><span id="heute"><b>Mo–Fr 10–19, Sa 10–18, So 10–15 Uhr</b></span><span>Marktstraße 33, Niederkassel-Rheidt</span></div>
+</section>
 
-<div class="mobil-call">
-  <a class="btn btn-gold" href="tel:+4922089337181">Anrufen</a>
-  <a class="btn btn-line dunkel" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sonnencenter+Rheidt+Marktstra%C3%9Fe+33+53859+Niederkassel" target="_blank" rel="noopener">Route</a>
+<div id="trailer"></div>
+
+<div id="studio">
+  <section class="szene"><img src="img/kino-schild-abend.jpg" style="object-position:50% 3%" alt="Beleuchtetes Schild des Sonnencenter Rheidt am Abend"><p>Egal, wie es draußen aussieht: Bei uns geht die Sonne auf.</p></section>
+  <section class="szene"><img src="img/hero-lounge.jpg" style="object-position:20% 60%" alt="Lounge mit grünen Samtsofas, Goldlampe und Palmentapete"><p>Erst mal ankommen. Wir nehmen uns Zeit und suchen mit dir die passende Bank aus.</p></section>
+  <section class="szene"><img src="img/bank1.jpg" style="object-position:50% 45%" alt="Blau leuchtende Sonnenbank"><p>Tür zu, Augen zu. Die nächsten Minuten gehören nur dir.</p></section>
+  <section class="szene"><img src="img/kaffee-tasse.jpg" alt="Tasse Kaffee mit Keks auf dem Lounge-Tisch"><p>Und danach? Bleib noch auf einen Kaffee.</p></section>
 </div>
 
-<script>
-(function(){
-  var S = window.STUDIO || {};
-  var jetzt = new Date();
-  function iso(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
-  var tp=/^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? (location.search.match(/[?&]testdatum=(\d{4}-\d\d-\d\d)/)||[])[1] : null; var heute = tp || iso(jetzt);
-  function uhr(z){ return z.replace(":00",""); }
-  function esc(t){ var d=document.createElement("div"); d.textContent=t; return d.innerHTML; }
+<section class="saal" id="leistungen">
+  <h2>Jetzt im Studio</h2>
+  <p>Sonne, Pflege, Nägel, Fußpflege und Pressotherapie an einem Ort.</p>
+  <div class="plakate">
+    <a class="plakat" href="leistungen.html"><img src="img/bank-roehren.jpg" alt=""><span><h3>Sonnen</h3><small>Gepflegte Ergoline-Bänke, ohne Termin</small></span></a>
+    <a class="plakat" href="leistungen.html#naegel"><img src="img/naegel.jpg" alt=""><span><h3>Nägel</h3><small>Maniküre und Shellac, nach Termin</small></span></a>
+    <a class="plakat" href="leistungen.html#fusspflege"><img src="img/fusspflege-regal.jpg" style="object-position:8% 50%" alt=""><span><h3>Fußpflege</h3><small>Kosmetische Fußpflege, nach Termin</small></span></a>
+    <a class="plakat" href="pressotherapie.html"><img src="img/presso-raum.jpg" style="object-position:62% 50%" alt=""><span><h3>Presso&shy;therapie</h3><small><span class="presso-text presso-start">Neu im Studio</span>. Wellness-Anwendung, keine medizinische Behandlung</small></span></a>
+    <a class="plakat" href="suncard.html"><img src="img/suncard-kachel.jpg" alt=""><span><h3>Suncard</h3><small>Guthaben aufladen oder Gutschein verschenken</small></span></a>
+    <a class="plakat" href="pflege.html"><img src="img/7suns-alle.jpg" style="object-position:72% 50%;filter:contrast(1.1) brightness(.62)" alt=""><span><h3>Sonnen&shy;pflege</h3><small>seven suns, persönlich für dich ausgesucht</small></span></a>
+  </div>
+</section>
 
-  /* Laufschrift */
-  var aktiv = (S.laufschrift||[]).filter(function(x){ return heute>=x.von && heute<=x.bis; }).map(function(x){ return x.text; });
-  if(!aktiv.length) aktiv = S.laufschrift_standard || [];
-  var band = document.getElementById("band");
-  if(band && aktiv.length){
-    var teil = aktiv.map(function(t){ return "<span>"+esc(t)+"</span>"; }).join("");
-    band.innerHTML = teil + teil;
-    band.style.setProperty("--dauer", Math.max(28, aktiv.join(" ").length*0.28)+"s");
-  }
+<section class="presse">
+  <h2>4,9</h2>
+  <p>von 5 Sternen bei über 160 Google-Bewertungen</p>
+  <div class="zitate">
+    <blockquote>„Es war wie ein Tag am Meer.“<cite>Google-Bewertung, Oktober 2026</cite></blockquote>
+    <blockquote>„Das Studio ist sehr sauber und sieht dazu auch wirklich einladend und gemütlich aus.“<cite>Google-Bewertung, Juni 2026</cite></blockquote>
+    <blockquote>„Sehr gepflegt und sauber, super Atmosphäre!“<cite>Google-Bewertung, August 2026</cite></blockquote>
+  </div>
+</section>
 
-  /* Öffnungszeiten */
-  var Z = S.zeiten || {};
-  var sonder = {}; (S.sondertage||[]).forEach(function(s){ sonder[s.datum]=s; });
-  var tage = ["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
-  var tab = document.getElementById("zeiten");
-  if(tab && Z[1]){
-    var reihen = [1,2,3,4,5,6,0].map(function(t){
-      var z = Z[t]; var cls = (t===jetzt.getDay() && !sonder[heute]) ? ' class="heute"' : "";
-      return "<tr"+cls+"><td>"+tage[t]+"</td><td>"+(z? uhr(z[0])+" – "+uhr(z[1])+" Uhr":"geschlossen")+"</td></tr>";
-    });
-    tab.innerHTML = reihen.join("");
-  }
-  var bald = (S.sondertage||[]).filter(function(s){
-    var d = new Date(s.datum+"T12:00:00"); var diff=(d-jetzt)/864e5; return diff>-1 && diff<=40;
-  });
-  var sEl = document.getElementById("sonder");
-  if(sEl && bald.length){
-    sEl.innerHTML = "<b>Besondere Öffnungszeiten</b><br>" + bald.map(function(s){
-      var d=s.datum.split("-"); return d[2]+"."+d[1]+". "+esc(s.name)+": "+(s.zeit? uhr(s.zeit[0])+"–"+uhr(s.zeit[1])+" Uhr":"geschlossen");
-    }).join("<br>");
-  }
-  var q=document.getElementById("quelle"); if(q&&S.stand){ var st=S.stand.split("-"); q.textContent="Abgeglichen mit unserem Google-Profil"; }
+<section class="programm" id="programm">
+  <div><h2>Das Programm der Woche</h2><p id="sonder">Zum Sonnen brauchst du keinen Termin. Für Nägel, Fußpflege und Pressotherapie ruf uns kurz an.</p></div>
+  <dl id="zeiten"></dl>
+</section>
 
-  /* Jetzt geöffnet? */
-  var zHeute = sonder[heute] ? sonder[heute].zeit : Z[jetzt.getDay()];
-  var statusEl = document.getElementById("status");
-  if(statusEl){
-    var min = jetzt.getHours()*60+jetzt.getMinutes();
-    function m(t){ var p=t.split(":"); return +p[0]*60+ +p[1]; }
-    var txt, offen=false;
-    if(zHeute && min>=m(zHeute[0]) && min<m(zHeute[1])){ offen=true; txt="Jetzt geöffnet · bis "+uhr(zHeute[1])+" Uhr"; }
-    else if(zHeute && min<m(zHeute[0])){ txt="Heute geöffnet ab "+uhr(zHeute[0])+" Uhr"; }
-    else {
-      for(var i=1;i<8;i++){ var d=new Date(jetzt.getTime()+i*864e5); var sd=sonder[iso(d)]; var z=sd? sd.zeit : Z[d.getDay()];
-        if(z){ txt="Wieder geöffnet "+(i===1?"morgen":tage[d.getDay()])+" ab "+uhr(z[0])+" Uhr"; break; } }
-    }
-    if(sonder[heute]) txt += " ("+sonder[heute].name+")";
-    statusEl.querySelector("span").textContent = txt || "";
-    if(!offen) statusEl.classList.add("zu");
-    var ks=document.getElementById("kopf-status"); if(ks){ ks.innerHTML="<i></i>"+esc(txt||""); if(!offen) ks.classList.add("zu"); }
-  }
+</main>
 
-  /* Aktions-Kästen */
-  var ak=(S.aktionen||[]).filter(function(a){ return heute>=a.von && heute<=a.bis; });
-  var aSec=document.getElementById("aktionen"), aL=document.getElementById("aktionsliste");
-  if(aSec&&aL&&ak.length){
-    aL.innerHTML=ak.map(function(a){
-      var b=a.bis.split("-");
-      var buchst="AKTION".split("").map(function(c,i){return '<i style="--n:'+i+'">'+c+'</i>';}).join(""); return '<article class="aktion"><div class="aktion-band"><span class="ab-wort" aria-label="Aktion">'+buchst+'</span><span class="ab-frist">'+esc(a.band||("Nur bis "+b[2]+"."+b[1]+"."))+'</span></div><img src="'+esc(a.bild)+'" alt="'+esc(a.bildtext||a.titel)+'" loading="lazy"><div class="a-text"><div class="eyebrow">'+esc(a.kicker||"Aktion")+'</div><h3>'+esc(a.titel)+'</h3><p>'+esc(a.text)+'</p><span class="frist">'+esc(a.frist||("Nur bis "+b[2]+"."+b[1]+"."))+'</span><a class="btn btn-gold" href="tel:+4922089337181">'+esc(a.knopf||"Jetzt anrufen")+'</a></div></article>';
-    }).join("");
-    aSec.hidden=false;
-    var ha=document.getElementById("hero-aktion"), ht=document.getElementById("hero-aktion-text");
-    if(ha&&ht){ var e0=ak[0].bis.split("-"); ht.textContent=ak[0].titel+(ak[0].band?" – "+ak[0].band:" – nur bis "+e0[2]+"."+e0[1]+"."); ha.hidden=false; }
-    var aks=[].slice.call(aL.querySelectorAll(".aktion"));
-    var aT=null; function aPruefen(){aT=null;var h=window.innerHeight||document.documentElement.clientHeight;
-      aks.forEach(function(x){var r=x.getBoundingClientRect(); if(r.top<h*0.85&&r.bottom>0) x.classList.add("sichtbar");});}
-    addEventListener("scroll",function(){if(!aT)aT=setTimeout(aPruefen,80);},{passive:true}); setTimeout(aPruefen,300);
-  }
-
-  /* Menü am Handy */
-  var mk=document.getElementById("menuknopf"), mn=document.getElementById("menu");
-  if(mk&&mn){
-    mk.addEventListener("click",function(){ var auf=mn.classList.toggle("offen"); mk.setAttribute("aria-expanded",auf); });
-    mn.querySelectorAll("a").forEach(function(a){ a.addEventListener("click",function(){ mn.classList.remove("offen"); mk.setAttribute("aria-expanded","false"); }); });
-  }
-
-  /* Studiovideos werden vom Besucher selbst gestartet und pausiert. */
-  /* Pressotherapie-Hinweis */
-  var p=document.getElementById("presso-label"); if(p && heute<"2027-01-02") p.textContent="Ab 02.01.2027";
-  var j=document.getElementById("jahr"); if(j) j.textContent=jetzt.getFullYear();
-})();
-</script>
-<script>
-(function(){var vs=[].slice.call(document.querySelectorAll("video.autovideo"));if(!vs.length)return;
- if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){vs.forEach(function(v){v.controls=true});return;}
- var t=null;function pruefen(){t=null;var h=window.innerHeight||document.documentElement.clientHeight;
-  vs.forEach(function(v){var r=v.getBoundingClientRect();var sichtbar=r.bottom>h*0.1&&r.top<h*0.9&&r.width>0;
-   if(sichtbar&&v.paused){v.play().catch(function(){});}else if(!sichtbar&&!v.paused){v.pause();}});}
- function bald(){if(!t)t=setTimeout(pruefen,150);}
- window.addEventListener("scroll",bald,{passive:true});window.addEventListener("resize",bald);pruefen();
-})();</script><script>(function(){var k=document.getElementById("kopf");if(!k)return;var t=null;function p(){t=null;k.classList.toggle("klein",(window.scrollY||0)>40);}addEventListener("scroll",function(){if(!t)t=setTimeout(p,60);},{passive:true});p();})();</script>
-<script data-goatcounter="https://sonnencenter-rheidt.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<footer class="abspann" id="kontakt">
+  <h2>Die Hauptrolle spielst du</h2>
+  <div class="reihe"><a class="knopf" href="tel:+4922089337181">02208 9337181</a><a class="knopf leer" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sonnencenter+Rheidt+Marktstra%C3%9Fe+33+53859+Niederkassel" target="_blank" rel="noopener">Route planen</a></div>
+  <dl>
+    <dt>Drehort</dt><dd>Marktstraße 33<br>53859 Niederkassel-Rheidt</dd>
+    <dt>Parken</dt><dd>gleich um die Ecke</dd>
+    <dt>Fortsetzung</dt><dd><a href="https://www.instagram.com/sonnencenter.rheidt" target="_blank" rel="noopener">Instagram</a></dd>
+    <dt>Kritiken</dt><dd><a href="https://g.page/r/CUCSYFHP8uU-EBM/review" target="_blank" rel="noopener">Google-Bewertungen</a></dd>
+    <dt>Vorschau</dt><dd><a href="besuch.html#newsletter">Aktionen per E-Mail</a></dd>
+  </dl>
+  <img src="img/logo-glanz.svg" alt="Sonnencenter Rheidt">
+  <small class="rechtlich"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></small>
+</footer>
+<div class="ruf"><a class="knopf" href="tel:+4922089337181">Anrufen</a><a class="knopf leer" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sonnencenter+Rheidt+Marktstra%C3%9Fe+33+53859+Niederkassel" target="_blank" rel="noopener">Route</a></div>
+<script src="kino.js"></script>
 <script src="studio-funktionen.js"></script>
+<script data-goatcounter="https://sonnencenter-rheidt.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
