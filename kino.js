@@ -10,25 +10,32 @@
   const kopf = document.querySelector(".kopf"), schmal = () => kopf.classList.toggle("klein", scrollY > 60);
   addEventListener("scroll", schmal, { passive: true }); schmal();
 
-  /* Auftakt auf der Startseite: Logo erscheint groß in der Mitte und wandert nach oben, einmal pro Besuch */
-  const vorhang = document.querySelector(".auftakt");
+  /* Auftakt auf der Startseite: die Sonne im Logo geht auf, dann wandert das Logo nach oben. Einmal pro Besuch. */
+  const logo = document.querySelector(".marke"), vorhang = document.querySelector(".auftakt");
   let gesehen = false;
-  try { gesehen = sessionStorage.getItem("auftakt"); sessionStorage.setItem("auftakt", "1"); } catch (e) {}
-  if (vorhang && !ruhig && !gesehen && scrollY < 60) {
-    const logo = document.querySelector(".marke"), start = () => {
-      const r = logo.getBoundingClientRect(), g = Math.min(innerWidth * .72, 560) / r.width;
-      const mitte = `translate(${innerWidth / 2 - r.left - r.width / 2}px,${innerHeight / 2 - r.top - r.height / 2}px)`;
-      logo.animate([
-        { transform: `${mitte} scale(${g * .94})`, opacity: 0, easing: "ease-out" },
-        { transform: `${mitte} scale(${g})`, opacity: 1, offset: .34 },
-        { transform: `${mitte} scale(${g * 1.02})`, opacity: 1, offset: .62, easing: "cubic-bezier(.6,0,.2,1)" },
-        { transform: "none", opacity: 1 }
-      ], { duration: 3600, fill: "backwards" });
-      vorhang.animate([{ opacity: 1, visibility: "visible" }, { opacity: 1, visibility: "visible", offset: .6 }, { opacity: 0, visibility: "visible" }], { duration: 3400 });
-      document.querySelectorAll(".kopf nav,.menue,.vorspann,.ton,.ruf").forEach(e => e.animate([{ opacity: 0 }, { opacity: 0, offset: .75 }, { opacity: 1 }], { duration: 4200 }));
-      const f = document.getElementById("film"); if (f) setTimeout(() => { f.currentTime = 0; }, 1900);
-    }, bild = logo.querySelector("img");
-    if (bild.complete) start(); else bild.addEventListener("load", start, { once: true });
+  if (vorhang) try { gesehen = sessionStorage.getItem("auftakt"); sessionStorage.setItem("auftakt", "1"); } catch (e) {}
+  if (!ruhig && vorhang && !gesehen && scrollY < 60) {
+    const r = logo.getBoundingClientRect(), g = Math.min(innerWidth * .78, 620) / r.width;
+    const mitte = `translate(${innerWidth / 2 - r.left - r.width / 2}px,${innerHeight / 2 - r.top - r.height / 2}px)`;
+    logo.classList.add("geht-auf", "ganz");
+    logo.animate([
+      { transform: `${mitte} scale(${g * .97})` },
+      { transform: `${mitte} scale(${g})`, offset: .68, easing: "cubic-bezier(.65,0,.15,1)" },
+      { transform: "none" }
+    ], { duration: 4200, fill: "backwards" });
+    vorhang.animate([{ opacity: 1, visibility: "visible" }, { opacity: 1, visibility: "visible", offset: .66 }, { opacity: 0, visibility: "visible" }], { duration: 4000 });
+    vorhang.animate([{ opacity: 0, transform: "scale(.35)" }, { opacity: 1, transform: "none" }], { duration: 2300, easing: "ease-out", pseudoElement: "::after" });
+    document.querySelectorAll(".kopf nav,.menue,.vorspann,.ton,.aktuell,.balken,.ruf").forEach(e => e.animate([{ opacity: 0 }, { opacity: 0, offset: .78 }, { opacity: 1 }], { duration: 5000 }));
+    const f = document.getElementById("film"); if (f) setTimeout(() => { f.currentTime = 0; }, 2500);
+  } else if (!ruhig) logo.classList.add("geht-auf");
+
+  /* Im Abspann geht die Sonne noch einmal auf */
+  const ende = document.querySelector(".abspann>img");
+  if (ende) {
+    const s = document.createElement("div"), l = logo.querySelector("svg").cloneNode(true);
+    s.className = "schluss"; l.setAttribute("viewBox", "270 228 1000 562"); l.setAttribute("aria-label", "Sonnencenter Rheidt, enjoy your sunshine");
+    s.append(l); ende.replaceWith(s);
+    if (!ruhig) new IntersectionObserver((e, io) => { if (e[0].isIntersecting) { s.classList.add("geht-auf", "ganz"); io.disconnect(); } }, { threshold: .4 }).observe(s);
   }
 
   /* Menü am Handy */
@@ -43,7 +50,7 @@
   menue.addEventListener("click", () => schalten(!nav.classList.contains("offen")));
   nav.addEventListener("click", e => { if (e.target.closest("a")) schalten(false); });
   addEventListener("keydown", e => { if (e.key === "Escape" && nav.classList.contains("offen")) { schalten(false); menue.focus(); } });
-  matchMedia("(min-width:1081px)").addEventListener("change", () => schalten(false));
+  matchMedia("(min-width:1241px)").addEventListener("change", () => schalten(false));
 
   /* Film: hochkant fürs Handy, quer für den PC */
   const film = $("film");
@@ -73,17 +80,29 @@
   }
   if (iso < "2027-01-02") document.querySelectorAll(".presso-start").forEach(e => e.textContent = "Ab 02.01.2027");
 
-  /* Laufende Aktionen als große Trailer */
-  if ($("trailer")) for (const a of (S.aktionen || []).filter(x => x.von <= iso && iso <= x.bis)) {
+  /* Laufende Aktionen: Hinweis im Startfilm und im Menü, darunter als große Trailer */
+  const aktionen = (S.aktionen || []).filter(x => x.von <= iso && iso <= x.bis);
+  if (aktionen.length) $("menueaktion").hidden = false;
+  if (aktionen.length && $("aktuell")) {
+    $("aktuell").hidden = false;
+    aktionen.slice(0, 3).forEach((a, i) => {
+      const l = document.createElement("a"), n = document.createElement("span"), w = document.createElement("small");
+      l.href = "#aktion-" + (i + 1); n.textContent = a.titel;
+      w.textContent = a.band || "bis " + a.bis.slice(8) + "." + a.bis.slice(5, 7) + ".";
+      l.append(n, w); $("aktuell").append(l);
+    });
+  }
+  if ($("trailer")) aktionen.forEach((a, i) => {
     const t = document.createElement("section");
     t.className = "trailer";
+    t.id = "aktion-" + (i + 1);
     t.innerHTML = '<img alt=""><div><small></small><h2></h2><p></p><a class="knopf" href="tel:+4922089337181"></a></div>';
     const q = s => t.querySelector(s);
     q("img").src = a.bild; q("img").alt = a.bildtext || a.titel;
-    q("small").textContent = a.kicker; q("h2").textContent = a.titel; q("p").textContent = a.text;
+    q("small").textContent = "Aktuell im Studio: " + a.kicker; q("h2").textContent = a.titel; q("p").textContent = a.text;
     q("a").textContent = a.knopf || "Anrufen: 02208 9337181";
     $("trailer").append(t);
-  }
+  });
 
   /* Produktfilme laufen nur, solange sie zu sehen sind */
   const vs = document.querySelectorAll("video.autovideo");

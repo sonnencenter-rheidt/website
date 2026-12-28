@@ -278,3 +278,70 @@ html{scroll-padding-top:74px}
 @media(max-width:1080px){:root{--kh:96px}.marke img{height:70px}.kopf nav{inset:0;padding-top:120px}.kopf.klein{height:70px}.kopf.klein .marke img{height:50px}.kopf.auf{height:96px;background:none}.menue{position:relative;z-index:2;background:rgba(0,0,0,.5)}}
 @media(max-width:860px){.ton{top:calc(var(--kh) + 4px);bottom:auto}.szene>div{height:70svh}.szene.breit>div{height:auto;aspect-ratio:4/3}.abspann>img{height:120px}}
 @media(prefers-reduced-motion:reduce){.szene img{animation:none!important}}
+
+/* Logo in der Mitte; seine beiden Striche laufen als Horizont ueber die ganze Breite aus */
+.marke{position:absolute;left:50%;top:14px;translate:-50% 0;display:block}
+.logo{display:block;height:98px;width:auto;overflow:hidden;filter:drop-shadow(0 0 20px rgba(255,190,100,.3));transition:height .4s}
+.kopf.klein .marke{top:9px}.kopf.klein .logo{height:55px}
+.marke::before,.marke::after{content:"";position:absolute;top:92.8%;width:min(36vw,620px);height:1.2px;background:linear-gradient(90deg,#d9b36a,transparent)}
+.marke::after{left:84.8%;transform-origin:0 0}
+.marke::before{right:84%;transform:scaleX(-1);transform-origin:50% 0}
+.glanz{position:absolute;inset:0;pointer-events:none;-webkit-mask:url(img/logo-kopf.svg) center/100% 100% no-repeat;mask:url(img/logo-kopf.svg) center/100% 100% no-repeat;background:linear-gradient(105deg,transparent 44%,#fff 50%,transparent 56%) 130% 0/300% 100% no-repeat;animation:glanz 9s 5s ease-in-out infinite}
+@keyframes glanz{0%{background-position:130% 0}22%,100%{background-position:-30% 0}}
+.l-strahl,.l-sonne,.l-horizont,.l-palme,.l-wedel,.l-wort{transform-box:view-box}
+.l-strahl{transform-origin:766px 439px;animation:funkeln 7s calc(4s + var(--i)*.22s) ease-in-out infinite}
+@keyframes funkeln{0%,24%,100%{opacity:1}12%{opacity:.35}}
+.l-wedel{transform-origin:956px 354px;animation:wiegen 8s ease-in-out infinite}
+@keyframes wiegen{0%,100%{rotate:-1.6deg}50%{rotate:2deg}}
+/* Sonnenaufgang */
+.geht-auf .l-sonne{animation:aufgang 1.5s .25s cubic-bezier(.2,.7,.2,1) both}
+.geht-auf .l-horizont{transform-origin:750px 444px;animation:ziehen .8s cubic-bezier(.3,.7,.2,1) both}
+.geht-auf .l-strahl{animation:strahlen .6s calc(1s + var(--i)*.09s) ease-out both,funkeln 7s calc(6s + var(--i)*.22s) ease-in-out infinite}
+.geht-auf.ganz .l-palme{transform-origin:944px 463px;animation:wachsen 1s .7s cubic-bezier(.2,.8,.2,1) both}
+.geht-auf.ganz .l-wort{animation:schreiben .7s calc(1s + var(--i)*.055s) ease-out both}
+.geht-auf.ganz .l-ort,.geht-auf.ganz .l-unter{animation:schreiben .8s 1.7s ease-out both}
+.geht-auf.ganz::before{animation:linieL 1.4s 3s ease-out both}.geht-auf.ganz::after{animation:linieR 1.4s 3s ease-out both}
+@keyframes aufgang{from{transform:translateY(122px)}}
+@keyframes ziehen{from{transform:scaleX(0)}}
+@keyframes strahlen{from{opacity:0;transform:scale(.8)}}
+@keyframes wachsen{from{opacity:0;transform:scale(.5)}}
+@keyframes schreiben{from{opacity:0;transform:translateY(12px)}}
+@keyframes linieL{from{opacity:0;transform:scaleX(-.1)}}
+@keyframes linieR{from{opacity:0;transform:scaleX(.1)}}
+.abspann .schluss{display:block;width:min(340px,76vw);margin:0 auto 34px}
+.abspann .logo{height:auto;width:100%}
+.auftakt::after{animation:none}
+
+/* Laufende Aktionen direkt im Film */
+.aktuell{position:absolute;z-index:3;right:var(--rand);bottom:clamp(24px,5vh,60px);width:min(380px,34vw)}
+.aktuell b{display:block;padding-bottom:10px;font:italic 22px/1.2 var(--titel);color:var(--gold)}
+.aktuell a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:58px;padding:8px 0;border-top:1px solid rgba(217,179,106,.55);text-decoration:none;text-shadow:0 1px 10px #000}
+.aktuell a span{font:23px/1.15 var(--titel)}.aktuell a small{flex:none;font-size:14px;color:#f0dcae}
+.aktuell a small::after{content:" ↓";color:var(--gold)}
+.aktuell a:hover span{color:var(--gold)}
+#trailer{scroll-margin-top:0}
+.ton{bottom:auto;top:calc(var(--kh) + 6px)}
+
+@media(min-width:1241px){
+ .kopf nav{display:grid;width:100%;grid-template-columns:1fr 1.15fr .9fr 236px 1.25fr .9fr .9fr;gap:0;text-align:center}
+ .kopf nav a:nth-child(4){grid-column:5}
+ .kopf nav a[aria-current]{box-shadow:none;color:var(--gold)}
+}
+@media(max-width:1240px){
+ :root{--kh:100px}
+ .kopf{justify-content:flex-end}.marke{top:12px}.logo{height:72px}.kopf.klein{height:70px}.kopf.klein .logo{height:52px}
+ .menue{display:block;position:relative;z-index:2;padding:0 16px;background:rgba(0,0,0,.45)}
+ .kopf nav{display:none;position:fixed;inset:0;flex-direction:column;gap:0;padding:124px var(--rand) 110px;background:#000;overflow-y:auto;text-align:center}
+ .kopf nav.offen{display:flex}
+ .kopf nav a,.kopf nav .nurmenue{display:block;padding:11px 0;font:clamp(27px,7.4vw,40px)/1.2 var(--titel);color:var(--licht)}
+ .kopf nav a[aria-current]{box-shadow:none;color:var(--gold)}
+ .kopf.auf{height:100px;background:none}.kopf.auf .logo{height:72px}
+}
+@media(max-width:860px){
+ .aktuell{position:static;width:auto;margin:20px 0 0}.aktuell b{font-size:19px;padding-bottom:6px}.aktuell a{min-height:50px}.aktuell a span{font-size:21px}
+ .leinwand{display:flex;flex-direction:column-reverse;padding:0 var(--rand) 14px}
+ .vorspann{position:static}.aktuell,.vorspann{z-index:2;position:relative;left:auto;right:auto;bottom:auto}
+ .vorspann h1{font-size:clamp(42px,12.5vw,64px)}.vorspann p{font-size:17px;margin-top:12px}
+}
+@media(prefers-reduced-motion:reduce){.logo *,.glanz{animation:none!important}.glanz{display:none}}
+@media(max-width:480px){.kopf.auf .logo{height:58px}.kopf.auf .marke{top:18px}.kopf.auf .menue{padding:0 8px;background:none}}
