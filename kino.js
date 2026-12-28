@@ -108,6 +108,7 @@
 
   /* Produktfilme laufen nur, solange sie zu sehen sind */
   const vs = document.querySelectorAll("video.autovideo");
+  if (matchMedia("(max-width:860px)").matches) vs.forEach(v => { if (v.poster.endsWith("film-q.jpg")) v.poster = "img/pflege-film-h.jpg"; });
   if (vs.length) {
     if (ruhig) vs.forEach(v => v.controls = true);
     else {

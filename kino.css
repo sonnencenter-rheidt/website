@@ -376,7 +376,18 @@ html{scroll-padding-top:74px}
  .stufen-kacheln{grid-template-columns:repeat(2,minmax(0,1fr))}.kachel p{font-size:16px}
 }
 .karten-titel::after{background:linear-gradient(0deg,rgba(0,0,0,.55),transparent 22%)}
-.titel>img[src*="pflege-buehne"],.akt>img[src*="pflege-buehne"]{filter:none}
-@media(min-width:861px){.titel.rechts>img[src*="pflege-buehne"]{left:24%;width:76%}.titel.rechts:has(img[src*="pflege-buehne"])::after{background:linear-gradient(90deg,#000 24%,rgba(0,0,0,.45) 42%,transparent 58%)}}
-@media(max-width:860px){.titel.rechts>img[src*="pflege-buehne"]{content:url(img/pflege-kachel.jpg);object-position:50% 30%}.titel.rechts:has(img[src*="pflege-buehne"])::after{background:linear-gradient(0deg,#000 24%,rgba(0,0,0,.6) 40%,transparent 56%)}}
-.plakat img[src*="suncard-plakat"],.plakat img[src*="pflege-kachel"]{filter:none}
+.plakat img[src*="suncard-plakat"]{filter:none}
+
+/* Pflege: Zusammenschnitt der Produktfilme */
+.pfilm{position:relative;display:block;overflow:hidden;background:#000;font-style:normal}
+.pfilm video{display:block;width:100%;height:100%;object-fit:cover}
+.pfilm small,.plakat .pfilm small{position:absolute;z-index:3;right:12px;bottom:12px;margin:0;padding:2px 9px;border-radius:99px;background:rgba(0,0,0,.65);color:var(--licht);font-size:13px}
+.plakat .pfilm{height:100%}.plakat .pfilm small{top:12px;bottom:auto}
+.akt>.pfilm{height:clamp(400px,78svh,760px)}.akt:nth-of-type(even)>.pfilm{order:2}
+.pflege-titel>.pfilm{position:absolute;inset:0 0 0 20%}
+.pflege-titel::after{background:linear-gradient(90deg,#000 20%,rgba(0,0,0,.6) 38%,transparent 54%),linear-gradient(0deg,rgba(0,0,0,.35),transparent 30%)}
+@media(max-width:860px){
+ .akt>.pfilm{height:auto;aspect-ratio:4/5;max-height:74svh}.akt:nth-of-type(even)>.pfilm{order:0}
+ .pflege-titel{height:86svh}.pflege-titel>.pfilm{inset:0 0 16%}.pflege-titel>.pfilm small{bottom:auto;top:calc(var(--kh) + 8px)}
+ .pflege-titel::after{background:linear-gradient(0deg,#000 18%,rgba(0,0,0,.78) 34%,transparent 58%)}
+}
