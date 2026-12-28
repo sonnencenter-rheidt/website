@@ -439,3 +439,17 @@ html{scroll-padding-top:74px}
  .kopf nav a:nth-child(4){grid-column:auto}.kopf nav a:nth-child(5){grid-column:6}
 }
 @media(min-width:1241px) and (max-width:1420px){.kopf nav{font-size:13px}}@media(min-width:1241px) and (max-width:1320px){.kopf nav{font-size:12.5px}}
+
+/* Menue: Kategorie unter dem Mauszeiger leuchtet gold, Linie waechst aus der Mitte, der Rest tritt zurueck */
+@media(min-width:1241px){
+ .kopf nav a{position:relative;justify-self:center;transition:color .3s,opacity .3s,transform .3s,text-shadow .3s}
+ .kopf nav a::after{content:"";position:absolute;left:0;right:0;bottom:5px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--gold) 25%,#ffe6ad 50%,var(--gold) 75%,transparent);transform:scaleX(0);transition:transform .35s ease-out}
+ .kopf nav a:focus-visible{color:#ffcf70}
+ .kopf nav a:focus-visible::after{transform:none}
+}
+@media(min-width:1241px) and (hover:hover){
+ .kopf nav:has(a:hover) a:not(:hover){opacity:.62}
+ .kopf nav a:hover{color:#ffcf70;transform:scale(1.09);text-shadow:0 0 18px rgba(217,179,106,.75),0 1px 8px rgba(0,0,0,.7)}
+ .kopf nav a:hover::after{transform:none}
+}
+@media(prefers-reduced-motion:reduce){.kopf nav a,.kopf nav a::after{transition:none}.kopf nav a:hover{transform:none}}
